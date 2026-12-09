@@ -1,0 +1,221 @@
+{
+  "generatedAtMs": 1796851098518,
+  "matches": {
+    "401873109": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Regional NFL football broadcaster"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "International NFL football coverage"
+      }
+    ],
+    "401873119": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Regional NFL football broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NFL football coverage"
+      }
+    ],
+    "401874775": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional Serie A football broadcaster"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International Serie A football coverage"
+      }
+    ],
+    "401878742": [
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League sports coverage"
+      },
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "International Premier League broadcast option"
+      }
+    ],
+    "401878743": [
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League sports coverage"
+      },
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "International Premier League broadcast option"
+      }
+    ],
+    "401878744": [
+      {
+        "tvgId": "CanalPlusSport2SK.sk@SD",
+        "channelTitle": "Canal+ Sport 2 SK",
+        "reason": "Likely Premier League international broadcaster"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional Premier League sports coverage"
+      }
+    ],
+    "401879206": [
+      {
+        "tvgId": "CanalPlusSport2SK.sk@SD",
+        "channelTitle": "Canal+ Sport 2 SK",
+        "reason": "Likely Premier League international broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League sports coverage"
+      }
+    ],
+    "401884704": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Regional Bundesliga football broadcaster"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International Bundesliga football coverage"
+      }
+    ],
+    "401915281": [
+      {
+        "tvgId": "beINSports1Turk.tr@SD",
+        "channelTitle": "beIN Sports 1 Turk (1080p)",
+        "reason": "Turkish club Champions League coverage"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional Champions League sports coverage"
+      }
+    ],
+    "401915367": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "UEFA Champions League international broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Champions League sports coverage"
+      }
+    ],
+    "401915368": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "UEFA Champions League international broadcaster"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional Champions League sports coverage"
+      }
+    ],
+    "401915370": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "French club Champions League coverage"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Champions League sports coverage"
+      }
+    ],
+    "401937107": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ],
+    "401937108": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ],
+    "401937109": [
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ],
+    "401937110": [
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ],
+    "401937111": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ],
+    "401938680": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "International NBA basketball broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional NBA basketball coverage"
+      }
+    ]
+  }
+}
