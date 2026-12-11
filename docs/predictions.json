@@ -1,117 +1,117 @@
 {
   "dateIso": "2026-12-11",
-  "generatedAtMs": 1796968431485,
-  "highlightSummary": "Quantitative analysis for the upcoming slate highlights high-confidence Premier League fixtures and upcoming NFL matchups, emphasizing tactical mismatches and home-field advantages.",
+  "generatedAtMs": 1797032057440,
+  "highlightSummary": "Strong quantitative edges emerge across the Premier League, NBA, and NFL Week 15 slate, led by Liverpool's dominant home metrics against Leeds United and Detroit's explosive offensive matchup versus Tennessee.",
   "powerGames": [
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Manchester City",
-      "awayTeam": "Chelsea",
-      "predictionType": "Home Win",
-      "confidencePct": 95,
-      "analysisNote": "Manchester City's dominant midfield control at the Etihad creates an insurmountable barrier for Chelsea's inconsistent defensive shape.",
-      "kickoffTimeDisplay": "3:00 PM GMT"
-    },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Liverpool",
       "awayTeam": "Leeds United",
-      "predictionType": "Home Win & Over 2.5",
-      "confidencePct": 92,
-      "analysisNote": "Liverpool's high-intensity press will heavily exploit Leeds' open defensive transitions, leading to a high-scoring home victory.",
-      "kickoffTimeDisplay": "8:00 PM GMT"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Ipswich Town",
-      "awayTeam": "Newcastle United",
-      "predictionType": "Away Win",
-      "confidencePct": 89,
-      "analysisNote": "Newcastle's superior squad depth and tactical discipline outclass the newly promoted hosts across all key statistical metrics.",
-      "kickoffTimeDisplay": "3:00 PM GMT"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Cincinnati Bengals",
-      "awayTeam": "Kansas City Chiefs",
-      "predictionType": "Away Win",
-      "confidencePct": 88,
-      "analysisNote": "Kansas City's veteran poise in high-pressure matchups gives them a distinct edge in this marquee AFC showdown.",
-      "kickoffTimeDisplay": "1:00 PM EST"
+      "predictionType": "Liverpool -1.5 AH",
+      "confidencePct": 93,
+      "analysisNote": "Liverpool's home expected goals differential ranks among the league's elite, while Leeds United's high defensive line is vulnerable to rapid counter-transitions.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Detroit Lions",
       "awayTeam": "Tennessee Titans",
-      "predictionType": "Home Win",
-      "confidencePct": 94,
-      "analysisNote": "Detroit's explosive offensive line and relentless ground attack completely overwhelm the visiting Titans defense.",
-      "kickoffTimeDisplay": "1:00 PM EST"
+      "predictionType": "Detroit Lions -6.5",
+      "confidencePct": 91,
+      "analysisNote": "Detroit's offensive efficiency and red-zone conversion rate heavily outpace Tennessee's struggling secondary, projecting a comfortable multi-score margin.",
+      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "San Antonio Spurs",
+      "predictionType": "Boston Celtics -7.5",
+      "confidencePct": 89,
+      "analysisNote": "Boston's perimeter shooting volume and defensive rating at home create a significant net-rating advantage over San Antonio's young rotation.",
+      "kickoffTimeDisplay": "12/11 - 8:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Chelsea",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 88,
+      "analysisNote": "Both clubs generate high-quality central chances and maintain aggressive pressing triggers, pointing toward an open, high-scoring contest.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Cincinnati Bengals",
+      "awayTeam": "Kansas City Chiefs",
+      "predictionType": "Over 47.5 Total Points",
+      "confidencePct": 87,
+      "analysisNote": "Elite quarterback efficiency on both sides combined with high-tempo passing scripts makes the over a strong quantitative play.",
+      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
     }
   ],
   "otherPredictions": [
     {
       "leagueLabel": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brentford",
-      "predictionType": "Both Teams to Score",
-      "confidencePct": 84,
-      "analysisNote": "Both west London sides boast proactive attacking setups that frequently yield defensive vulnerabilities.",
-      "kickoffTimeDisplay": "3:00 PM GMT"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Elche",
-      "awayTeam": "Sevilla",
-      "predictionType": "Away Win or Draw (X2)",
-      "confidencePct": 80,
-      "analysisNote": "Sevilla's tactical resilience away from home makes them tough to beat against lower-block opponents.",
-      "kickoffTimeDisplay": "8:00 PM CET"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Udinese",
-      "awayTeam": "Frosinone",
-      "predictionType": "Home Win",
-      "confidencePct": 78,
-      "analysisNote": "Udinese maintains a robust physical advantage at home, vital for breaking down Frosinone's defensive shape.",
-      "kickoffTimeDisplay": "6:30 PM CET"
-    },
-    {
-      "leagueLabel": "Bundesliga",
-      "homeTeam": "Hamburg SV",
-      "awayTeam": "Schalke 04",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 82,
-      "analysisNote": "Historic rivals clash with aggressive attacking philosophies, pointing towards an open, high-scoring affair.",
-      "kickoffTimeDisplay": "8:30 PM CET"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Cleveland Browns",
-      "awayTeam": "Atlanta Falcons",
-      "predictionType": "Under 43.5 Total Points",
-      "confidencePct": 75,
-      "analysisNote": "Elaborate defensive schemes and run-heavy game plans will likely dictate a lower-scoring tempo.",
-      "kickoffTimeDisplay": "1:00 PM EST"
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Newcastle United",
+      "predictionType": "Newcastle United ML",
+      "confidencePct": 83,
+      "analysisNote": "Newcastle's midfield physicality and superior shot-creation metrics should control territory against newly promoted Ipswich Town.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Miami Dolphins",
       "awayTeam": "Chicago Bears",
-      "predictionType": "Home Win",
-      "confidencePct": 85,
-      "analysisNote": "Miami's speed on turf proves difficult for Chicago's defense to contain over four quarters.",
-      "kickoffTimeDisplay": "1:00 PM EST"
+      "predictionType": "Miami Dolphins -3.0",
+      "confidencePct": 81,
+      "analysisNote": "Miami's speed on the perimeter exploits Chicago's zone coverage tendencies, giving the Dolphins a clear yards-per-play edge.",
+      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brentford",
+      "predictionType": "Both Teams to Score - Yes",
+      "confidencePct": 79,
+      "analysisNote": "This West London derby consistently features high transition volume, with both attacks reliably converting set-piece and wide-area opportunities.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "New York Jets",
       "awayTeam": "Denver Broncos",
-      "predictionType": "Away Win",
-      "confidencePct": 72,
-      "analysisNote": "Denver's defensive takeaway propensity gives them the marginal edge in a tightly contested defensive battle.",
-      "kickoffTimeDisplay": "4:05 PM EST"
+      "predictionType": "Under 41.5 Total Points",
+      "confidencePct": 78,
+      "analysisNote": "Two disciplined defensive fronts capable of generating consistent interior pressure suggest a low-scoring, field-position battle.",
+      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Cleveland Browns",
+      "awayTeam": "Atlanta Falcons",
+      "predictionType": "Atlanta Falcons +2.5",
+      "confidencePct": 76,
+      "analysisNote": "Atlanta's balanced rushing attack can neutralize Cleveland's pass rush, keeping this matchup within a single possession.",
+      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 75,
+      "analysisNote": "Tactical discipline in high-stakes knockout-style fixtures often compresses space between the lines, limiting clear-cut scoring chances.",
+      "kickoffTimeDisplay": "FT"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Internazionale",
+      "predictionType": "Internazionale +0.5 AH",
+      "confidencePct": 74,
+      "analysisNote": "Inter's compact defensive structure and counter-attacking precision travel well against Dortmund's possession-heavy approach.",
+      "kickoffTimeDisplay": "FT"
     }
   ]
 }
