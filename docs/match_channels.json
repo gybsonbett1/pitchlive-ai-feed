@@ -1,15 +1,221 @@
 {
-  "generatedAtMs": 1797032057440,
+  "generatedAtMs": 1797087047858,
   "matches": {
-    "401873110": [],
-    "401873111": [],
-    "401873112": [],
-    "401873117": [],
-    "401873119": [],
-    "401878742": [],
-    "401878743": [],
-    "401878744": [],
-    "401879206": [],
-    "401909456": []
+    "401873110": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Carries live NFL games"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Broadcasts live NFL matchups"
+      }
+    ],
+    "401873119": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Hungarian NFL rights holder"
+      },
+      {
+        "tvgId": "AztecaDeportesNetwork.mx@SD",
+        "channelTitle": "Azteca Deportes Network (720p)",
+        "reason": "Mexican NFL sports broadcaster"
+      }
+    ],
+    "401874820": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Carries live Serie A matches"
+      },
+      {
+        "tvgId": "beINSportsEnglish3.qa@SD",
+        "channelTitle": "beIN Sports English 3 (576p)",
+        "reason": "International Serie A English feed"
+      }
+    ],
+    "401874821": [
+      {
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Balkan Serie A match broadcast"
+      },
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2 (576p)",
+        "reason": "English European football coverage"
+      }
+    ],
+    "401874982": [
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Serie A match coverage"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Carries European football leagues"
+      }
+    ],
+    "401878742": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "Marquee Premier League English broadcast"
+      },
+      {
+        "tvgId": "CanalPlusSport2SK.sk@SD",
+        "channelTitle": "Canal+ Sport 2 SK",
+        "reason": "Carries marquee Premier League fixtures"
+      }
+    ],
+    "401878743": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "Top-tier Premier League English coverage"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Premium Premier League match broadcast"
+      }
+    ],
+    "401878744": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2 (576p)",
+        "reason": "Secondary English Premier League feed"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Balkan Premier League rights holder"
+      }
+    ],
+    "401879206": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "Primary English Premier League broadcaster"
+      },
+      {
+        "tvgId": "CanalPlusSport2SK.sk@SD",
+        "channelTitle": "Canal+ Sport 2 SK",
+        "reason": "Carries live Premier League matches"
+      }
+    ],
+    "401882767": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "French LaLiga rights holder"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Carries live LaLiga fixtures"
+      }
+    ],
+    "401882770": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "Main English LaLiga match feed"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "French LaLiga rights holder"
+      }
+    ],
+    "401882771": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2 (576p)",
+        "reason": "English LaLiga international broadcast"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional LaLiga sports broadcaster"
+      }
+    ],
+    "401882775": [
+      {
+        "tvgId": "beINSportsEnglish3.qa@SD",
+        "channelTitle": "beIN Sports English 3 (576p)",
+        "reason": "English LaLiga overflow channel"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Balkan LaLiga premium broadcast"
+      }
+    ],
+    "401884701": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "German football league broadcaster"
+      },
+      {
+        "tvgId": "5Plus.il@SD",
+        "channelTitle": "5Plus (1080p)",
+        "reason": "Secondary European football feed"
+      }
+    ],
+    "401884703": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Carries live Bundesliga fixtures"
+      },
+      {
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Broadcasts German Bundesliga matches"
+      }
+    ],
+    "401884705": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Carries live Bundesliga matches"
+      },
+      {
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "High-definition European football feed"
+      }
+    ],
+    "401884708": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Hungarian Bundesliga rights holder"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "French Bundesliga match coverage"
+      }
+    ],
+    "401884709": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Hungarian Bundesliga rights holder"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "French Bundesliga rights holder"
+      }
+    ]
   }
 }
