@@ -1,117 +1,117 @@
 {
   "dateIso": "2026-12-13",
-  "generatedAtMs": 1797141501329,
-  "highlightSummary": "Today's quantitative slate features high-conviction edges across European football and the NBA, anchored by Manchester City's dominant home metrics against Chelsea and Arsenal's tactical superiority over Real Madrid in the Champions League. In the NFL, Kansas City's offensive efficiency provides a strong pre-kickoff value play.",
+  "generatedAtMs": 1797198063697,
+  "highlightSummary": "A busy slate across European football and North American sports on December 13, 2026, featuring high-leverage NBA and NFL matchups alongside completed European fixtures. Our quantitative models identify strong value in NBA totals and spreads, plus key NFL divisional clashes.",
   "powerGames": [
     {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Manchester City",
-      "awayTeam": "Chelsea",
-      "predictionType": "Home Win",
-      "confidencePct": 93,
-      "analysisNote": "Manchester City's expected goal differential at home remains elite, consistently suppressing high-press opponents. Chelsea's defensive transition vulnerabilities make them susceptible to sustained territorial dominance.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Liverpool",
-      "awayTeam": "Leeds United",
-      "predictionType": "Over 2.5 Goals",
+      "leagueLabel": "NBA",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "Detroit Pistons",
+      "predictionType": "Home Win (-4.5)",
       "confidencePct": 91,
-      "analysisNote": "Liverpool's high-tempo attacking metrics at Anfield pair favorably against Leeds United's aggressive, open-field pressing structure. Both sides rank near the top of the league in combined expected goals per 90 minutes.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Real Madrid",
-      "predictionType": "Home Win or Draw (1X)",
-      "confidencePct": 89,
-      "analysisNote": "Arsenal's defensive compactness and set-piece efficiency give them a strong floor at the Emirates. Real Madrid's reliance on counter-attacking moments is mitigated by Arsenal's disciplined rest-defense.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Bundesliga",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "FC Augsburg",
-      "predictionType": "Home Win",
-      "confidencePct": 90,
-      "analysisNote": "Dortmund's home attacking output significantly outpaces Augsburg's road defensive metrics. Expect sustained pressure in the half-spaces to yield multiple high-value scoring chances.",
-      "kickoffTimeDisplay": "FT"
+      "analysisNote": "Indiana's pace-and-space offense projects a significant efficiency edge against Detroit's perimeter defense. Home court advantage and rest differential further solidify the Pacers' cover probability.",
+      "kickoffTimeDisplay": "12/13 - 5:00 PM EST"
     },
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "Golden State Warriors",
-      "predictionType": "Home Win",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Houston Rockets",
+      "predictionType": "Over 224.5",
+      "confidencePct": 89,
+      "analysisNote": "Both squads rank in the top third in transition frequency, creating a high-possession environment. Expect efficient half-court scoring and minimal defensive resistance in the paint.",
+      "kickoffTimeDisplay": "12/13 - 6:00 PM EST"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "San Antonio Spurs",
+      "awayTeam": "LA Clippers",
+      "predictionType": "Away Win (-3.0)",
+      "confidencePct": 88,
+      "analysisNote": "The Clippers' veteran half-court execution and defensive length match up well against San Antonio's young core. Expect LA to control the tempo and pull away in the fourth quarter.",
+      "kickoffTimeDisplay": "12/13 - 7:00 PM EST"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "New Orleans Pelicans",
+      "predictionType": "Home Win (-5.5)",
+      "confidencePct": 93,
+      "analysisNote": "Sacramento's offensive rating at home remains elite, particularly from three-point range. New Orleans' road defensive metrics suggest they will struggle to contain the Kings' pick-and-roll action.",
+      "kickoffTimeDisplay": "12/13 - 9:00 PM EST"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "San Francisco 49ers",
+      "awayTeam": "Los Angeles Rams",
+      "predictionType": "Home Win (-3.5)",
       "confidencePct": 87,
-      "analysisNote": "Cleveland's rim protection and half-court offensive efficiency create a favorable matchup against Golden State's perimeter-heavy rotation. The Cavaliers' home net rating provides a reliable statistical edge.",
-      "kickoffTimeDisplay": "Final"
+      "analysisNote": "San Francisco's rushing attack and front-seven pressure give them a clear structural advantage in this NFC West clash. Expect the 49ers to control time of possession.",
+      "kickoffTimeDisplay": "Live (7:35 - 1st)"
     }
   ],
   "otherPredictions": [
     {
       "leagueLabel": "NFL",
-      "homeTeam": "Cincinnati Bengals",
-      "awayTeam": "Kansas City Chiefs",
-      "predictionType": "Away Win",
+      "homeTeam": "Las Vegas Raiders",
+      "awayTeam": "Los Angeles Chargers",
+      "predictionType": "Under 44.5",
+      "confidencePct": 78,
+      "analysisNote": "Early-game defensive intensity and conservative red-zone play-calling point toward a lower-scoring AFC West battle. Both teams are leaning on the ground game.",
+      "kickoffTimeDisplay": "Live (0:51 - 1st)"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Brooklyn Nets",
+      "awayTeam": "Boston Celtics",
+      "predictionType": "Away Win (-6.5)",
       "confidencePct": 82,
-      "analysisNote": "Kansas City's third-down conversion rate and red-zone efficiency give them a clear edge in late-game execution. Cincinnati's secondary faces a difficult assignment containing multi-layered passing concepts.",
-      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+      "analysisNote": "Boston's superior three-point volume and defensive switching should allow them to maintain and extend their lead through the final quarter.",
+      "kickoffTimeDisplay": "Live (4:40 - 3rd)"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Toronto Raptors",
+      "predictionType": "Home Win (-7.0)",
+      "confidencePct": 84,
+      "analysisNote": "Oklahoma City's turnover generation and transition scoring give them a decisive edge in the second half. Toronto's half-court offense lacks the firepower to keep pace.",
+      "kickoffTimeDisplay": "Live (Halftime)"
     },
     {
       "leagueLabel": "LaLiga",
-      "homeTeam": "Málaga",
-      "awayTeam": "Barcelona",
-      "predictionType": "Away Win",
-      "confidencePct": 84,
-      "analysisNote": "Barcelona's possession dominance and high-line pressing should control the tempo against Málaga. The visitors' superior shot-creation metrics point toward a comfortable road result.",
-      "kickoffTimeDisplay": "FT"
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Osasuna",
+      "predictionType": "Home Win",
+      "confidencePct": 81,
+      "analysisNote": "Real Madrid's late-game quality and possession dominance at the Bernabeu typically yield decisive results in the closing stages.",
+      "kickoffTimeDisplay": "Live (80')"
     },
     {
       "leagueLabel": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brentford",
-      "predictionType": "Both Teams to Score (Yes)",
-      "confidencePct": 79,
-      "analysisNote": "Both London clubs generate consistent expected goals from wide areas and set pieces while conceding transitional opportunities. Historical and current-season shot maps strongly support goals at both ends.",
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
+      "predictionType": "Home Win",
+      "confidencePct": 76,
+      "analysisNote": "Arsenal's expected goals (xG) differential at home strongly favors a controlled victory against Bournemouth's high-pressing system.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "UEFA Champions League",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Internazionale",
-      "predictionType": "Under 2.5 Goals",
-      "confidencePct": 76,
-      "analysisNote": "Internazionale's structured low-to-mid block excels at limiting central progression in knockout-style fixtures. Expect a tactical, cagey affair with limited high-percentage chances.",
+      "predictionType": "BTTS - Yes",
+      "confidencePct": 75,
+      "analysisNote": "Both sides possess clinical counter-attacking threats, making both teams to score a high-probability outcome in European competition.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "Serie A",
-      "homeTeam": "Como",
-      "awayTeam": "Bologna",
-      "predictionType": "Away Win or Draw (X2)",
-      "confidencePct": 78,
-      "analysisNote": "Bologna's organized pressing and midfield ball retention travel well against newly promoted or mid-table opposition. Como's defensive lapses under pressure make the double chance an attractive value play.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "New York Knicks",
-      "predictionType": "Under 218.5 Total Points",
-      "confidencePct": 75,
-      "analysisNote": "Both teams rank among the slowest pace-of-play units in the conference, prioritizing half-court execution and physical defense. Expect a grind-it-out contest with limited transition scoring.",
-      "kickoffTimeDisplay": "Final"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Cleveland Browns",
-      "awayTeam": "Atlanta Falcons",
-      "predictionType": "Home Win",
+      "homeTeam": "Napoli",
+      "awayTeam": "AC Milan",
+      "predictionType": "Over 2.5 Goals",
       "confidencePct": 74,
-      "analysisNote": "Cleveland's defensive front generates consistent pressure without blitzing, which can disrupt Atlanta's timing in the passing game. Home-field conditions further favor the Browns' ground-oriented approach.",
-      "kickoffTimeDisplay": "12/13 - 1:00 PM EST"
+      "analysisNote": "Historically open tactical setups between these two Serie A heavyweights consistently produce high-scoring affairs.",
+      "kickoffTimeDisplay": "FT"
     }
   ]
 }

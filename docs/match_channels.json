@@ -1,11 +1,125 @@
 {
-  "generatedAtMs": 1797141501329,
+  "generatedAtMs": 1797198063697,
   "matches": {
-    "401873110": [],
-    "401873111": [],
-    "401873112": [],
-    "401873114": [],
-    "401873117": [],
-    "401873119": []
+    "401873118": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Arena4 broadcasts live NFL games"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "beIN Sports France airs NFL matchups"
+      }
+    ],
+    "401873120": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Arena4 broadcasts live NFL games"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "5Sport airs live NFL coverage"
+      }
+    ],
+    "401873121": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Arena4 broadcasts live NFL games"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "beIN Sports France airs NFL matchups"
+      }
+    ],
+    "401882769": [
+      {
+        "tvgId": "beINSportsEnglish1.qa@SD",
+        "channelTitle": "beIN Sports English 1 (576p)",
+        "reason": "beIN Sports broadcasts LaLiga matches"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Arena Sport airs LaLiga football"
+      }
+    ],
+    "401910098": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "beIN Sports France airs NBA games"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Arena Sport broadcasts NBA matchups"
+      }
+    ],
+    "401910099": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "beIN Sports France airs NBA games"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "5Sport broadcasts live NBA coverage"
+      }
+    ],
+    "401910100": [
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Arena Sport broadcasts NBA matchups"
+      },
+      {
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "5Live airs live NBA games"
+      }
+    ],
+    "401910101": [
+      {
+        "tvgId": "beINSports.qa@MENA",
+        "channelTitle": "beIN Sports (720p)",
+        "reason": "beIN Sports carries NBA coverage"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Arena Sport broadcasts NBA matchups"
+      }
+    ],
+    "401910102": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (720p)",
+        "reason": "beIN Sports France airs NBA games"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "5Sport broadcasts live NBA coverage"
+      }
+    ],
+    "401910103": [
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Arena Sport broadcasts NBA matchups"
+      },
+      {
+        "tvgId": "beINSports.qa@MENA",
+        "channelTitle": "beIN Sports (720p)",
+        "reason": "beIN Sports carries NBA coverage"
+      }
+    ]
   }
 }
