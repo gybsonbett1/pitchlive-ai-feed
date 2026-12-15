@@ -1,117 +1,117 @@
 {
-  "dateIso": "2026-12-13",
-  "generatedAtMs": 1797198063697,
-  "highlightSummary": "A busy slate across European football and North American sports on December 13, 2026, featuring high-leverage NBA and NFL matchups alongside completed European fixtures. Our quantitative models identify strong value in NBA totals and spreads, plus key NFL divisional clashes.",
+  "dateIso": "2026-12-15",
+  "generatedAtMs": 1797336081081,
+  "highlightSummary": "Today's slate features high-leverage UEFA Champions League clashes alongside key domestic matchups in Serie A, Bundesliga, NBA, and NFL.",
   "powerGames": [
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Indiana Pacers",
-      "awayTeam": "Detroit Pistons",
-      "predictionType": "Home Win (-4.5)",
-      "confidencePct": 91,
-      "analysisNote": "Indiana's pace-and-space offense projects a significant efficiency edge against Detroit's perimeter defense. Home court advantage and rest differential further solidify the Pacers' cover probability.",
-      "kickoffTimeDisplay": "12/13 - 5:00 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Chicago Bulls",
-      "awayTeam": "Houston Rockets",
-      "predictionType": "Over 224.5",
-      "confidencePct": 89,
-      "analysisNote": "Both squads rank in the top third in transition frequency, creating a high-possession environment. Expect efficient half-court scoring and minimal defensive resistance in the paint.",
-      "kickoffTimeDisplay": "12/13 - 6:00 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "San Antonio Spurs",
-      "awayTeam": "LA Clippers",
-      "predictionType": "Away Win (-3.0)",
-      "confidencePct": 88,
-      "analysisNote": "The Clippers' veteran half-court execution and defensive length match up well against San Antonio's young core. Expect LA to control the tempo and pull away in the fourth quarter.",
-      "kickoffTimeDisplay": "12/13 - 7:00 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Sacramento Kings",
-      "awayTeam": "New Orleans Pelicans",
-      "predictionType": "Home Win (-5.5)",
-      "confidencePct": 93,
-      "analysisNote": "Sacramento's offensive rating at home remains elite, particularly from three-point range. New Orleans' road defensive metrics suggest they will struggle to contain the Kings' pick-and-roll action.",
-      "kickoffTimeDisplay": "12/13 - 9:00 PM EST"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "San Francisco 49ers",
-      "awayTeam": "Los Angeles Rams",
-      "predictionType": "Home Win (-3.5)",
-      "confidencePct": 87,
-      "analysisNote": "San Francisco's rushing attack and front-seven pressure give them a clear structural advantage in this NFC West clash. Expect the 49ers to control time of possession.",
-      "kickoffTimeDisplay": "Live (7:35 - 1st)"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Las Vegas Raiders",
-      "awayTeam": "Los Angeles Chargers",
-      "predictionType": "Under 44.5",
-      "confidencePct": 78,
-      "analysisNote": "Early-game defensive intensity and conservative red-zone play-calling point toward a lower-scoring AFC West battle. Both teams are leaning on the ground game.",
-      "kickoffTimeDisplay": "Live (0:51 - 1st)"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Brooklyn Nets",
-      "awayTeam": "Boston Celtics",
-      "predictionType": "Away Win (-6.5)",
-      "confidencePct": 82,
-      "analysisNote": "Boston's superior three-point volume and defensive switching should allow them to maintain and extend their lead through the final quarter.",
-      "kickoffTimeDisplay": "Live (4:40 - 3rd)"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Oklahoma City Thunder",
-      "awayTeam": "Toronto Raptors",
-      "predictionType": "Home Win (-7.0)",
-      "confidencePct": 84,
-      "analysisNote": "Oklahoma City's turnover generation and transition scoring give them a decisive edge in the second half. Toronto's half-court offense lacks the firepower to keep pace.",
-      "kickoffTimeDisplay": "Live (Halftime)"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Real Madrid",
-      "awayTeam": "Osasuna",
-      "predictionType": "Home Win",
-      "confidencePct": 81,
-      "analysisNote": "Real Madrid's late-game quality and possession dominance at the Bernabeu typically yield decisive results in the closing stages.",
-      "kickoffTimeDisplay": "Live (80')"
-    },
-    {
-      "leagueLabel": "Premier League",
+      "leagueLabel": "UEFA Champions League",
       "homeTeam": "Arsenal",
-      "awayTeam": "AFC Bournemouth",
-      "predictionType": "Home Win",
-      "confidencePct": 76,
-      "analysisNote": "Arsenal's expected goals (xG) differential at home strongly favors a controlled victory against Bournemouth's high-pressing system.",
+      "awayTeam": "Real Madrid",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 92,
+      "analysisNote": "Both sides possess elite attacking transitions and high expected goals metrics in European competition. Expect an open tactical battle with multiple scoring opportunities.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "UEFA Champions League",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Internazionale",
-      "predictionType": "BTTS - Yes",
-      "confidencePct": 75,
-      "analysisNote": "Both sides possess clinical counter-attacking threats, making both teams to score a high-probability outcome in European competition.",
+      "predictionType": "Both Teams to Score - Yes",
+      "confidencePct": 89,
+      "analysisNote": "Dortmund's aggressive home pressing creates chances but leaves space behind for Inter's clinical counter-attacks. Both squads have consistently found the net in recent UCL fixtures.",
+      "kickoffTimeDisplay": "FT"
+    },
+    {
+      "leagueLabel": "Bundesliga",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "Werder Bremen",
+      "predictionType": "Bayern Munich -1.5 AH",
+      "confidencePct": 94,
+      "analysisNote": "Bayern's dominant possession and superior squad depth overwhelm mid-table opposition at home. Werder Bremen's defensive metrics struggle against high-volume shot creators.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Washington Wizards",
+      "predictionType": "Boston Celtics -10.5",
+      "confidencePct": 91,
+      "analysisNote": "Boston's net rating and perimeter efficiency far outpace Washington's league-low defensive rating. Expect the Celtics to control the pace and pull away early.",
+      "kickoffTimeDisplay": "Final"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Cincinnati Bengals",
+      "awayTeam": "Kansas City Chiefs",
+      "predictionType": "Over 47.5 Total Points",
+      "confidencePct": 88,
+      "analysisNote": "Both quarterbacks excel in high-leverage passing situations, and neither defense has consistently contained explosive playmakers. A fast-paced, high-scoring affair is projected.",
+      "kickoffTimeDisplay": "Final"
+    }
+  ],
+  "otherPredictions": [
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Tottenham Hotspur",
+      "predictionType": "Tottenham Hotspur Win",
+      "confidencePct": 82,
+      "analysisNote": "Tottenham's attacking quality and midfield control give them a clear edge over Hull City. Spurs should dictate tempo and secure all three points.",
+      "kickoffTimeDisplay": "FT"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como",
+      "predictionType": "Real Betis Win",
+      "confidencePct": 79,
+      "analysisNote": "Real Betis brings superior European experience and home-field intensity against Como. Their structured buildup should break down the visitors' defense.",
+      "kickoffTimeDisplay": "FT"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Espanyol",
+      "awayTeam": "Celta Vigo",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 76,
+      "analysisNote": "Both clubs tend to adopt cautious tactical setups in tightly contested LaLiga fixtures. Expect a physical midfield battle with limited clear-cut chances.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "Serie A",
-      "homeTeam": "Napoli",
-      "awayTeam": "AC Milan",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 74,
-      "analysisNote": "Historically open tactical setups between these two Serie A heavyweights consistently produce high-scoring affairs.",
-      "kickoffTimeDisplay": "FT"
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "predictionType": "Lazio Win",
+      "confidencePct": 81,
+      "analysisNote": "Lazio's organized pressing and clinical finishing provide a strong advantage over Frosinone. The visitors should control possession and capitalize on set pieces.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "Lecce",
+      "awayTeam": "Internazionale",
+      "predictionType": "Internazionale Win",
+      "confidencePct": 85,
+      "analysisNote": "Inter's defensive solidity and lethal attacking depth make them heavy favorites on the road. Lecce will struggle to contain Inter's wing-back rotations.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Milwaukee Bucks",
+      "predictionType": "Over 228.5 Total Points",
+      "confidencePct": 78,
+      "analysisNote": "Both teams feature elite offensive engines capable of scoring in bunches from beyond the arc. High pace and star-driven usage point toward the over.",
+      "kickoffTimeDisplay": "Final"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Detroit Lions",
+      "awayTeam": "Tennessee Titans",
+      "predictionType": "Detroit Lions -6.5",
+      "confidencePct": 83,
+      "analysisNote": "Detroit's balanced rushing attack and aggressive defensive front match up favorably against Tennessee. The Lions should establish control in the trenches.",
+      "kickoffTimeDisplay": "Final"
     }
   ]
 }
