@@ -1,117 +1,117 @@
 {
-  "dateIso": "2026-12-15",
-  "generatedAtMs": 1797336081081,
-  "highlightSummary": "Today's slate features high-leverage UEFA Champions League clashes alongside key domestic matchups in Serie A, Bundesliga, NBA, and NFL.",
+  "dateIso": "2026-12-16",
+  "generatedAtMs": 1797400675447,
+  "highlightSummary": "Quantitative models for December 16, 2026 highlight heavyweight Premier League and LaLiga clashes, led by Manchester City and Barcelona anchoring the top tier statistical models.",
   "powerGames": [
     {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Real Madrid",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 92,
-      "analysisNote": "Both sides possess elite attacking transitions and high expected goals metrics in European competition. Expect an open tactical battle with multiple scoring opportunities.",
-      "kickoffTimeDisplay": "FT"
+      "leagueLabel": "Premier League",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Hull City",
+      "predictionType": "Manchester City to Win & Over 2.5 Goals",
+      "confidencePct": 96,
+      "analysisNote": "Superior xG metrics and overwhelming home dominance heavily favor a comfortable multi-goal victory for City.",
+      "kickoffTimeDisplay": "20:00 UTC"
     },
     {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "Internazionale",
-      "predictionType": "Both Teams to Score - Yes",
-      "confidencePct": 89,
-      "analysisNote": "Dortmund's aggressive home pressing creates chances but leaves space behind for Inter's clinical counter-attacks. Both squads have consistently found the net in recent UCL fixtures.",
-      "kickoffTimeDisplay": "FT"
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
+      "predictionType": "Barcelona to Win",
+      "confidencePct": 94,
+      "analysisNote": "Camp Nou historical advantage combined with superior possession metrics point straight to a home win.",
+      "kickoffTimeDisplay": "20:30 UTC"
     },
     {
       "leagueLabel": "Bundesliga",
       "homeTeam": "Bayern Munich",
       "awayTeam": "Werder Bremen",
-      "predictionType": "Bayern Munich -1.5 AH",
-      "confidencePct": 94,
-      "analysisNote": "Bayern's dominant possession and superior squad depth overwhelm mid-table opposition at home. Werder Bremen's defensive metrics struggle against high-volume shot creators.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Washington Wizards",
-      "predictionType": "Boston Celtics -10.5",
+      "predictionType": "Bayern Munich -1.5 Asian Handicap",
       "confidencePct": 91,
-      "analysisNote": "Boston's net rating and perimeter efficiency far outpace Washington's league-low defensive rating. Expect the Celtics to control the pace and pull away early.",
-      "kickoffTimeDisplay": "Final"
+      "analysisNote": "Bayern's elite offensive conversion rate matches up favorably against Bremen's vulnerable defensive shape.",
+      "kickoffTimeDisplay": "19:30 UTC"
     },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Cincinnati Bengals",
-      "awayTeam": "Kansas City Chiefs",
-      "predictionType": "Over 47.5 Total Points",
-      "confidencePct": 88,
-      "analysisNote": "Both quarterbacks excel in high-leverage passing situations, and neither defense has consistently contained explosive playmakers. A fast-paced, high-scoring affair is projected.",
-      "kickoffTimeDisplay": "Final"
-    }
-  ],
-  "otherPredictions": [
     {
       "leagueLabel": "Premier League",
-      "homeTeam": "Hull City",
+      "homeTeam": "Liverpool",
       "awayTeam": "Tottenham Hotspur",
-      "predictionType": "Tottenham Hotspur Win",
-      "confidencePct": 82,
-      "analysisNote": "Tottenham's attacking quality and midfield control give them a clear edge over Hull City. Spurs should dictate tempo and secure all three points.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Real Betis",
-      "awayTeam": "Como",
-      "predictionType": "Real Betis Win",
-      "confidencePct": 79,
-      "analysisNote": "Real Betis brings superior European experience and home-field intensity against Como. Their structured buildup should break down the visitors' defense.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Espanyol",
-      "awayTeam": "Celta Vigo",
-      "predictionType": "Under 2.5 Goals",
-      "confidencePct": 76,
-      "analysisNote": "Both clubs tend to adopt cautious tactical setups in tightly contested LaLiga fixtures. Expect a physical midfield battle with limited clear-cut chances.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
-      "predictionType": "Lazio Win",
-      "confidencePct": 81,
-      "analysisNote": "Lazio's organized pressing and clinical finishing provide a strong advantage over Frosinone. The visitors should control possession and capitalize on set pieces.",
-      "kickoffTimeDisplay": "Scheduled"
+      "predictionType": "Both Teams to Score & Over 2.5 Goals",
+      "confidencePct": 89,
+      "analysisNote": "High-intensity pressing systems from both sides create predictable volume in transitional scoring opportunities.",
+      "kickoffTimeDisplay": "20:00 UTC"
     },
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Lecce",
       "awayTeam": "Internazionale",
-      "predictionType": "Internazionale Win",
+      "predictionType": "Internazionale to Win",
+      "confidencePct": 87,
+      "analysisNote": "Inter's depth and defensive organization provide a significant edge on the road against struggling Lecce.",
+      "kickoffTimeDisplay": "19:45 UTC"
+    }
+  ],
+  "otherPredictions": [
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle United",
+      "predictionType": "Under 3.5 Goals",
       "confidencePct": 85,
-      "analysisNote": "Inter's defensive solidity and lethal attacking depth make them heavy favorites on the road. Lecce will struggle to contain Inter's wing-back rotations.",
-      "kickoffTimeDisplay": "Scheduled"
+      "analysisNote": "Tactical conservatism from both managers tends to lower the overall match tempo and scoring chances.",
+      "kickoffTimeDisplay": "19:30 UTC"
     },
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Milwaukee Bucks",
-      "predictionType": "Over 228.5 Total Points",
-      "confidencePct": 78,
-      "analysisNote": "Both teams feature elite offensive engines capable of scoring in bunches from beyond the arc. High pace and star-driven usage point toward the over.",
-      "kickoffTimeDisplay": "Final"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Detroit Lions",
-      "awayTeam": "Tennessee Titans",
-      "predictionType": "Detroit Lions -6.5",
+      "leagueLabel": "Premier League",
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Coventry City",
+      "predictionType": "AFC Bournemouth Win",
       "confidencePct": 83,
-      "analysisNote": "Detroit's balanced rushing attack and aggressive defensive front match up favorably against Tennessee. The Lions should establish control in the trenches.",
-      "kickoffTimeDisplay": "Final"
+      "analysisNote": "Bournemouth's recent home form metrics outpace the visiting side across key defensive metrics.",
+      "kickoffTimeDisplay": "19:45 UTC"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Fulham",
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 81,
+      "analysisNote": "Both squads boast aggressive attacking schemes that frequently bypass midfield stability.",
+      "kickoffTimeDisplay": "19:45 UTC"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Racing Santander",
+      "predictionType": "Sevilla to Win",
+      "confidencePct": 79,
+      "analysisNote": "Sevilla's squad quality and home crowd support should prove decisive against lower-tier opposition.",
+      "kickoffTimeDisplay": "18:00 UTC"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "predictionType": "Draw or Villarreal",
+      "confidencePct": 76,
+      "analysisNote": "Villarreal's structural discipline on the road makes them difficult to break down defensively.",
+      "kickoffTimeDisplay": "19:00 UTC"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "Frosinone",
+      "awayTeam": "Lazio",
+      "predictionType": "Lazio to Win",
+      "confidencePct": 74,
+      "analysisNote": "Lazio's veteran experience in tight fixtures gives them the narrow edge in expected goal models.",
+      "kickoffTimeDisplay": "17:30 UTC"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Valencia",
+      "awayTeam": "Espanyol",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 72,
+      "analysisNote": "Low historical conversion rates for both offenses point toward a tight, low-scoring affair.",
+      "kickoffTimeDisplay": "18:30 UTC"
     }
   ]
 }
