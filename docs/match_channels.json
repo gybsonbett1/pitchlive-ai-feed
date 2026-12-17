@@ -1,150 +1,220 @@
 {
-  "generatedAtMs": 1797400675447,
+  "generatedAtMs": 1797466021205,
   "matches": {
-    "401873124": [
-      {
-        "tvgId": "beINSports.qa@MENA",
-        "channelTitle": "beIN Sports (720p)",
-        "reason": "NFL coverage on beIN Sports"
-      }
-    ],
-    "401873125": [
-      {
-        "tvgId": "ArenaSportPremiumM1.mk@SD",
-        "channelTitle": "Arena Sport Premium M1",
-        "reason": "International NFL broadcast option"
-      }
-    ],
-    "401873126": [
-      {
-        "tvgId": "ArenaSportPremiumM2.mk@SD",
-        "channelTitle": "Arena Sport Premium M2",
-        "reason": "International NFL broadcast option"
-      }
-    ],
-    "401873131": [
-      {
-        "tvgId": "5Live.il@SD",
-        "channelTitle": "5Live (1080p)",
-        "reason": "International NFL broadcast option"
-      }
-    ],
-    "401873133": [
-      {
-        "tvgId": "ArenaSportPremiumM3.mk@SD",
-        "channelTitle": "Arena Sport Premium M3",
-        "reason": "International NFL broadcast option"
-      }
-    ],
     "401874996": [
       {
-        "tvgId": "beINSports5.qa@MENA",
-        "channelTitle": "beIN Sports 5 (1080p)",
-        "reason": "Serie A coverage on beIN Sports"
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Serie A broadcaster"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French Serie A broadcaster"
       }
     ],
     "401875016": [
       {
-        "tvgId": "beINSports4.qa@MENA",
-        "channelTitle": "beIN Sports 4 (1080p)",
-        "reason": "Serie A coverage on beIN Sports"
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional Serie A broadcaster"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French Serie A broadcaster"
       }
     ],
     "401878740": [
       {
         "tvgId": "beINSports2.qa@MENA",
         "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "Premier League coverage on beIN Sports"
+        "reason": "MENA Premier League broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional Premier League coverage"
       }
     ],
     "401879199": [
       {
         "tvgId": "beINSports1.qa@MENA",
         "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "Premier League coverage on beIN Sports"
+        "reason": "MENA Premier League broadcaster"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional Premier League coverage"
       }
     ],
     "401879200": [
       {
-        "tvgId": "beINSports2.qa@MENA",
-        "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "Premier League coverage on beIN Sports"
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "MENA Premier League broadcaster"
       },
       {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "Premium European Premier League broadcast"
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "Israeli Premier League broadcaster"
       }
     ],
     "401879201": [
       {
         "tvgId": "beINSports3.qa@MENA",
         "channelTitle": "beIN Sports 3 (720p)",
-        "reason": "Premier League coverage on beIN Sports"
+        "reason": "MENA Premier League broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Premier League coverage"
       }
     ],
     "401879203": [
       {
         "tvgId": "beINSports1.qa@MENA",
         "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "Premier League coverage on beIN Sports"
+        "reason": "MENA Premier League broadcaster"
       },
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European Premier League broadcast option"
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League coverage"
       }
     ],
     "401882757": [
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "LaLiga coverage on beIN Sports France"
+        "reason": "French LaLiga rights holder"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional LaLiga sports coverage"
       }
     ],
     "401882758": [
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "LaLiga coverage on beIN Sports France"
+        "reason": "French LaLiga rights holder"
+      },
+      {
+        "tvgId": "beINSports3.qa@MENA",
+        "channelTitle": "beIN Sports 3 (720p)",
+        "reason": "MENA LaLiga rights holder"
       }
     ],
     "401882760": [
       {
-        "tvgId": "beINSports3.qa@MENA",
-        "channelTitle": "beIN Sports 3 (720p)",
-        "reason": "LaLiga coverage on beIN Sports"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French LaLiga rights holder"
+      },
+      {
+        "tvgId": "beINSports4.qa@MENA",
+        "channelTitle": "beIN Sports 4 (1080p)",
+        "reason": "MENA LaLiga rights holder"
       }
     ],
     "401882762": [
       {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "LaLiga coverage on beIN Sports France"
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "MENA LaLiga rights holder"
       },
       {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "European LaLiga broadcast option"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French LaLiga rights holder"
       }
     ],
     "401884700": [
       {
-        "tvgId": "beINSports6.qa@MENA",
-        "channelTitle": "beIN Sports 6 (1080p)",
-        "reason": "Bundesliga coverage on beIN Sports"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French Bundesliga rights holder"
+      },
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Hungarian Bundesliga rights holder"
       }
     ],
-    "401910116": [
+    "401910117": [
       {
-        "tvgId": "beINSports7.qa@MENA",
-        "channelTitle": "beIN Sports 7 (1080p)",
-        "reason": "NBA coverage on beIN Sports"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French NBA rights holder"
       },
       {
         "tvgId": "5Sport.il@SD",
         "channelTitle": "5Sport",
-        "reason": "International NBA broadcast option"
+        "reason": "Israeli NBA rights holder"
+      }
+    ],
+    "401910118": [
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French NBA rights holder"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NBA sports coverage"
+      }
+    ],
+    "401910119": [
+      {
+        "tvgId": "beINSports.qa@MENA",
+        "channelTitle": "beIN Sports (720p)",
+        "reason": "MENA NBA rights holder"
+      },
+      {
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Israeli NBA rights holder"
+      }
+    ],
+    "401910120": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French NBA rights holder"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional NBA sports coverage"
+      }
+    ],
+    "401910121": [
+      {
+        "tvgId": "beINSports.qa@MENA",
+        "channelTitle": "beIN Sports (720p)",
+        "reason": "MENA NBA rights holder"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Israeli NBA rights holder"
+      }
+    ],
+    "401910122": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French NBA rights holder"
+      },
+      {
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Israeli NBA rights holder"
       }
     ]
   }
