@@ -1,7 +1,7 @@
 {
   "dateIso": "2026-12-18",
-  "generatedAtMs": 1797554264863,
-  "highlightSummary": "Strong home favorites anchor today's slate across Europe's top football leagues, highlighted by Manchester City, Bayern Munich, and Barcelona, alongside key NBA and NFL matchups.",
+  "generatedAtMs": 1797631226279,
+  "highlightSummary": "December 18 features high-conviction mismatches in the Premier League and NBA, led by Manchester City hosting Hull City and Boston Celtics welcoming the Utah Jazz, alongside value spots in LaLiga and the upcoming NFL weekend slate.",
   "powerGames": [
     {
       "leagueLabel": "Premier League",
@@ -9,91 +9,64 @@
       "awayTeam": "Hull City",
       "predictionType": "Home Win (-1.5 AH)",
       "confidencePct": 94,
-      "analysisNote": "Manchester City's dominant possession metrics and attacking depth at the Etihad create a massive mismatch against Hull City's backline. Expect City to control tempo early and secure a comfortable multi-goal victory.",
+      "analysisNote": "Manchester City's dominant possession metrics and attacking depth at the Etihad create a massive gulf in class against Hull City. Expect sustained pressure from the opening whistle and a comfortable multi-goal margin.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
-      "leagueLabel": "Bundesliga",
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Werder Bremen",
-      "predictionType": "Home Win & Over 2.5 Goals",
+      "leagueLabel": "NBA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Utah Jazz",
+      "predictionType": "Home Win (-8.5 Spread)",
       "confidencePct": 92,
-      "analysisNote": "Bayern Munich consistently posts elite expected-goals figures at home, while Werder Bremen's high-risk defensive structure leaves them vulnerable in transition. A high-scoring home victory is the most probable outcome.",
-      "kickoffTimeDisplay": "Scheduled"
+      "analysisNote": "Boston's elite perimeter defense and three-point volume give them a decisive edge at TD Garden against a rebuilding Utah squad. The Celtics' net rating differential projects a double-digit home victory.",
+      "kickoffTimeDisplay": "12/18 - 7:30 PM EST"
     },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Barcelona",
       "awayTeam": "Real Sociedad",
       "predictionType": "Home Win",
-      "confidencePct": 89,
-      "analysisNote": "Barcelona's midfield control and pressing efficiency give them a clear edge against Real Sociedad's structured setup. Home-field advantage should translate into sustained territorial dominance.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Lecce",
-      "awayTeam": "Internazionale",
-      "predictionType": "Away Win",
-      "confidencePct": 88,
-      "analysisNote": "Internazionale's defensive solidity and clinical counter-attacking quality far outpace Lecce's mid-table metrics. Inter's road consistency makes them a strong play to take all three points.",
+      "confidencePct": 90,
+      "analysisNote": "Barcelona's high-pressing system and superior expected goals (xG) output at home should overwhelm Real Sociedad's midfield. Their ability to control tempo makes a home victory the strongest play.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Denver Nuggets",
-      "awayTeam": "Atlanta Hawks",
-      "predictionType": "Home Win",
-      "confidencePct": 87,
-      "analysisNote": "Denver's half-court offensive efficiency and altitude advantage pose significant problems for Atlanta's perimeter defense. The Nuggets should dictate pace and pull away in the second half.",
-      "kickoffTimeDisplay": "12/17 - 9:00 PM EST"
-    }
-  ],
-  "otherPredictions": [
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "New York Knicks",
+      "predictionType": "Away Win",
+      "confidencePct": 88,
+      "analysisNote": "New York's disciplined half-court offense and rebounding dominance match up favorably against Washington's porous interior defense. The Knicks should dictate pace and pull away in the second half.",
+      "kickoffTimeDisplay": "12/18 - 7:00 PM EST"
+    },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Liverpool",
       "awayTeam": "Tottenham Hotspur",
       "predictionType": "Over 2.5 Goals",
-      "confidencePct": 84,
-      "analysisNote": "Both sides favor aggressive, vertical attacking systems that generate high-quality chances while leaving space behind. Expect an open, end-to-end contest with multiple goals.",
+      "confidencePct": 87,
+      "analysisNote": "Both sides deploy aggressive, high-line pressing systems that consistently generate high-xG transition opportunities. Recent head-to-head trends and attacking form strongly favor an open, high-scoring affair.",
       "kickoffTimeDisplay": "Scheduled"
-    },
+    }
+  ],
+  "otherPredictions": [
     {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Brentford",
-      "awayTeam": "Newcastle United",
-      "predictionType": "Both Teams to Score (Yes)",
-      "confidencePct": 81,
-      "analysisNote": "Brentford's set-piece threat at home pairs well against Newcastle's dynamic transition play. Both teams have the attacking personnel to find the net.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Sevilla",
-      "awayTeam": "Racing Santander",
-      "predictionType": "Home Win",
-      "confidencePct": 82,
-      "analysisNote": "Sevilla's superior squad depth and tactical experience at home give them a clear edge over Racing Santander. Expect Sevilla to control possession and grind out a win.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Lazio",
+      "leagueLabel": "NBA",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Oklahoma City Thunder",
       "predictionType": "Away Win",
-      "confidencePct": 79,
-      "analysisNote": "Lazio's structured buildup and superior individual quality in the final third should overwhelm Frosinone's defense. Look for Lazio to capitalize on their chances.",
-      "kickoffTimeDisplay": "Scheduled"
+      "confidencePct": 84,
+      "analysisNote": "Oklahoma City's league-leading turnover creation and perimeter length should disrupt Charlotte's offensive rhythm. The Thunder's transition efficiency gives them a clear road advantage.",
+      "kickoffTimeDisplay": "12/18 - 7:00 PM EST"
     },
     {
       "leagueLabel": "NFL",
-      "homeTeam": "Los Angeles Chargers",
-      "awayTeam": "San Francisco 49ers",
-      "predictionType": "Under 47.5 Total Points",
-      "confidencePct": 77,
-      "analysisNote": "Both defenses rank well in limiting explosive plays, and San Francisco's ground-oriented approach should keep the clock moving. A disciplined, lower-scoring battle is anticipated.",
-      "kickoffTimeDisplay": "12/17 - 8:15 PM EST"
+      "homeTeam": "Buffalo Bills",
+      "awayTeam": "Chicago Bears",
+      "predictionType": "Home Win",
+      "confidencePct": 82,
+      "analysisNote": "Buffalo's balanced offensive attack and late-season home-field advantage in Orchard Park present a tough test for Chicago. Expect the Bills to control time of possession and limit explosive plays.",
+      "kickoffTimeDisplay": "12/19 - 8:20 PM EST"
     },
     {
       "leagueLabel": "NFL",
@@ -101,17 +74,44 @@
       "awayTeam": "Seattle Seahawks",
       "predictionType": "Home Win",
       "confidencePct": 80,
-      "analysisNote": "Philadelphia's physicality in the trenches and red-zone efficiency give them a strong advantage at home. Seattle will struggle to contain the Eagles' balanced offense.",
+      "analysisNote": "Philadelphia's dominant offensive line and rushing efficiency should wear down Seattle's front seven over four quarters. The Eagles' red-zone execution gives them the edge at home.",
       "kickoffTimeDisplay": "12/19 - 5:00 PM EST"
     },
     {
+      "leagueLabel": "NBA",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Cleveland Cavaliers",
+      "predictionType": "Away Win",
+      "confidencePct": 79,
+      "analysisNote": "Cleveland's twin-tower frontcourt and efficient pick-and-roll offense provide a reliable scoring floor on the road. Detroit's perimeter defense will struggle to contain the Cavaliers' guard rotation.",
+      "kickoffTimeDisplay": "12/18 - 7:30 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle United",
+      "predictionType": "Both Teams to Score (Yes)",
+      "confidencePct": 77,
+      "analysisNote": "Brentford's strong home scoring record and set-piece threat pair well with Newcastle's direct counter-attacking quality. Both defenses have shown vulnerability in transition, pointing to goals at both ends.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "predictionType": "Draw or Away Win (X2)",
+      "confidencePct": 75,
+      "analysisNote": "Villarreal's technical quality in the final third gives them the tools to break down Osasuna's compact low block. Backing the visitors on the double chance offers solid value in a tight matchup.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
       "leagueLabel": "NFL",
-      "homeTeam": "Buffalo Bills",
-      "awayTeam": "Chicago Bears",
-      "predictionType": "Home Win (-3.5)",
-      "confidencePct": 76,
-      "analysisNote": "Buffalo's explosive passing attack and home-field edge in December conditions create a tough matchup for Chicago. The Bills should build a comfortable lead.",
-      "kickoffTimeDisplay": "12/19 - 8:20 PM EST"
+      "homeTeam": "Green Bay Packers",
+      "awayTeam": "Miami Dolphins",
+      "predictionType": "Over 44.5 Points",
+      "confidencePct": 74,
+      "analysisNote": "Both offenses feature explosive downfield passing schemes capable of generating quick-strike touchdowns. With two aggressive play-callers, this matchup projects a relatively high-scoring script.",
+      "kickoffTimeDisplay": "12/20 - 1:00 PM EST"
     }
   ]
 }
