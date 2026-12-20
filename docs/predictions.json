@@ -1,117 +1,117 @@
 {
-  "dateIso": "2026-12-19",
-  "generatedAtMs": 1797715246689,
-  "highlightSummary": "Quantitative models highlight marquee matchups across the NFL, NBA, and elite European football leagues for December 19, 2026, driven by high-confidence statistical edges.",
+  "dateIso": "2026-12-20",
+  "generatedAtMs": 1797743044273,
+  "highlightSummary": "Quantitative models highlight decisive matchups across the Premier League, UEFA Champions League, LaLiga, Serie A, and Bundesliga for December 20, 2026, driven by high-efficiency metrics and historical home-field edges.",
   "powerGames": [
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Buffalo Bills",
-      "awayTeam": "Chicago Bears",
-      "predictionType": "Buffalo Bills -6.5",
-      "confidencePct": 94,
-      "analysisNote": "Buffalo's offensive efficiency metrics at home heavily outmatch Chicago's defensive road splits.",
-      "kickoffTimeDisplay": "12/19 - 8:20 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Denver Nuggets",
-      "awayTeam": "Los Angeles Lakers",
-      "predictionType": "Denver Nuggets ML",
-      "confidencePct": 92,
-      "analysisNote": "Altitude advantage combined with strong rim protection models gives Denver a clear edge.",
-      "kickoffTimeDisplay": "12/19 - 9:00 PM EST"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Philadelphia Eagles",
-      "awayTeam": "Seattle Seahawks",
-      "predictionType": "Philadelphia Eagles -3.5",
-      "confidencePct": 90,
-      "analysisNote": "Philadelphia's dominant line of scrimmage metrics heavily favor a multi-score home victory.",
-      "kickoffTimeDisplay": "12/19 - 5:00 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Dallas Mavericks",
-      "awayTeam": "Chicago Bulls",
-      "predictionType": "Over 228.5 Total Points",
-      "confidencePct": 88,
-      "analysisNote": "Both squads rank in the top quartile of pace factor and struggle defensively in transition.",
-      "kickoffTimeDisplay": "12/19 - 8:00 PM EST"
-    },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Manchester City",
       "awayTeam": "Hull City",
-      "predictionType": "Manchester City -1.5",
-      "confidencePct": 86,
-      "analysisNote": "Possession domination metrics heavily point to a comprehensive multi-goal win for the hosts.",
-      "kickoffTimeDisplay": "Post-Match"
+      "predictionType": "Home Win & Over 2.5 Goals",
+      "confidencePct": 95,
+      "analysisNote": "Manchester City boasts overwhelming home possession metrics and an elite expected goals (xG) differential against lower-tier defensive blocks.",
+      "kickoffTimeDisplay": "15:00 GMT"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Liverpool",
+      "awayTeam": "Tottenham Hotspur",
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 92,
+      "analysisNote": "High-intensity transitional metrics suggest both sides will create numerous high-value scoring chances despite defensive vulnerabilities.",
+      "kickoffTimeDisplay": "17:30 GMT"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Real Madrid",
+      "predictionType": "Home Win",
+      "confidencePct": 88,
+      "analysisNote": "Arsenal's suffocating defensive press at the Emirates historically limits elite transition teams from establishing sustained possession.",
+      "kickoffTimeDisplay": "20:00 GMT"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
+      "predictionType": "Home Win",
+      "confidencePct": 91,
+      "analysisNote": "Blaugrana control the midfield tempo exceptionally well at home, severely neutralizing Real Sociedad's vertical passing lanes.",
+      "kickoffTimeDisplay": "20:00 GMT"
+    },
+    {
+      "leagueLabel": "Bundesliga",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "Eintracht Frankfurt",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 89,
+      "analysisNote": "Both clubs consistently outperform league averages in final-third entries and shot conversion rates.",
+      "kickoffTimeDisplay": "14:30 GMT"
     }
   ],
   "otherPredictions": [
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Charlotte Hornets",
-      "awayTeam": "Portland Trail Blazers",
-      "predictionType": "Portland Trail Blazers +4.5",
-      "confidencePct": 84,
-      "analysisNote": "Efficiency models suggest this spread is inflated by over two points relative to true power ratings.",
-      "kickoffTimeDisplay": "12/19 - 6:00 PM EST"
+      "leagueLabel": "Premier League",
+      "homeTeam": "Brentford",
+      "awayTeam": "Newcastle United",
+      "predictionType": "Away Win or Draw (Double Chance)",
+      "confidencePct": 83,
+      "analysisNote": "Newcastle's physical midfield presence gives them an edge in winning second balls in tight away fixtures.",
+      "kickoffTimeDisplay": "12:30 GMT"
     },
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Orlando Magic",
-      "predictionType": "Under 224.5 Total Points",
-      "confidencePct": 82,
-      "analysisNote": "Defensive rating trends over the last ten games indicate a slower, more deliberate tempo.",
-      "kickoffTimeDisplay": "12/19 - 7:00 PM EST"
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Internazionale",
+      "predictionType": "Under 3.5 Goals",
+      "confidencePct": 85,
+      "analysisNote": "Tactical discipline and cautious European approaches point toward a tightly contested, low-scoring tactical battle.",
+      "kickoffTimeDisplay": "20:00 GMT"
     },
     {
       "leagueLabel": "LaLiga",
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
-      "predictionType": "Villarreal Draw No Bet",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Racing Santander",
+      "predictionType": "Home Win",
       "confidencePct": 80,
-      "analysisNote": "Villarreal's expected goals metrics on the road reflect superior finishing capability.",
-      "kickoffTimeDisplay": "Post-Match"
+      "analysisNote": "Sevilla leverages superior squad depth and home stadium atmosphere to break down defensive blocks.",
+      "kickoffTimeDisplay": "16:15 GMT"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Juventus",
+      "predictionType": "Draw",
+      "confidencePct": 76,
+      "analysisNote": "Evenly matched defensive metrics and conservative tactical setups make a stalemate the most probable outcome.",
+      "kickoffTimeDisplay": "19:45 GMT"
     },
     {
       "leagueLabel": "Bundesliga",
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
-      "predictionType": "Both Teams to Score - Yes",
-      "confidencePct": 79,
-      "analysisNote": "High pressing schemes from both clubs historically lead to defensive transitions and goals.",
-      "kickoffTimeDisplay": "Post-Match"
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 82,
+      "analysisNote": "Direct counter-attacking philosophies on both sides heavily favor goals scored at both ends.",
+      "kickoffTimeDisplay": "17:30 GMT"
     },
     {
       "leagueLabel": "Serie A",
-      "homeTeam": "Sassuolo",
-      "awayTeam": "Parma",
-      "predictionType": "Sassuolo ML",
-      "confidencePct": 77,
-      "analysisNote": "Home side exhibits superior shot creation statistics over the preceding month.",
-      "kickoffTimeDisplay": "Post-Match"
+      "homeTeam": "AC Milan",
+      "awayTeam": "Como",
+      "predictionType": "Home Win",
+      "confidencePct": 84,
+      "analysisNote": "AC Milan's superior individual quality in wide areas creates a mismatch against Como's compact low block.",
+      "kickoffTimeDisplay": "17:00 GMT"
     },
     {
       "leagueLabel": "LaLiga",
-      "homeTeam": "Valencia",
-      "awayTeam": "Espanyol",
-      "predictionType": "Under 2.5 Total Goals",
-      "confidencePct": 75,
-      "analysisNote": "Low conversion rates and solid block defenses point to a tightly contested low-scoring affair.",
-      "kickoffTimeDisplay": "Post-Match"
-    },
-    {
-      "leagueLabel": "Bundesliga",
-      "homeTeam": "Mainz",
-      "awayTeam": "FC Cologne",
-      "predictionType": "Mainz +0.25",
-      "confidencePct": 72,
-      "analysisNote": "Mainz holds a distinct advantage in home defensive duels and set-piece efficiency.",
-      "kickoffTimeDisplay": "Post-Match"
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 78,
+      "analysisNote": "Osasuna's aggressive defensive structure at El Sadar typically limits visiting teams to low-percentage long shots.",
+      "kickoffTimeDisplay": "18:30 GMT"
     }
   ]
 }
