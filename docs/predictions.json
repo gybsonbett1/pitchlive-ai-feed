@@ -1,117 +1,117 @@
 {
   "dateIso": "2026-12-21",
-  "generatedAtMs": 1797812677504,
-  "highlightSummary": "Comprehensive tactical review of top European football leagues, elite UEFA Champions League fixtures, and high-stakes NBA/NFL clashes for December 21, 2026.",
+  "generatedAtMs": 1797849537454,
+  "highlightSummary": "Monday's slate features high-confidence edges in the NFL prime-time matchup between Kansas City and New England, alongside key European football fixtures in the Premier League and LaLiga.",
   "powerGames": [
     {
+      "leagueLabel": "NFL",
+      "homeTeam": "Kansas City Chiefs",
+      "awayTeam": "New England Patriots",
+      "predictionType": "Kansas City Chiefs -6.5",
+      "confidencePct": 93,
+      "analysisNote": "Kansas City's offensive efficiency against man coverage gives them a decisive edge at Arrowhead. New England's passing attack lacks the explosive playmakers to keep pace over four quarters.",
+      "kickoffTimeDisplay": "12/21 - 8:15 PM EST"
+    },
+    {
       "leagueLabel": "Premier League",
-      "homeTeam": "Arsenal",
-      "awayTeam": "Manchester United",
-      "predictionType": "Home Win",
-      "confidencePct": 94,
-      "analysisNote": "Arsenal's tactical dominance and stellar home record give them a decisive edge in this classic fixture.",
-      "kickoffTimeDisplay": "FT"
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 91,
+      "analysisNote": "Both sides rank near the top of the league in expected goals created per 90 minutes. Chelsea's high defensive line should afford Aston Villa's forwards ample counter-attacking space.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "LaLiga",
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Betis",
+      "predictionType": "Athletic Club Win",
+      "confidencePct": 89,
+      "analysisNote": "Athletic Club's pressing intensity at San Mamés consistently disrupts possession-heavy opponents. Real Betis's recent away form shows vulnerability against direct wing play.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "UEFA Champions League",
       "homeTeam": "Arsenal",
       "awayTeam": "Real Madrid",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 91,
-      "analysisNote": "An elite European showdown featuring two high-octane attacking units guaranteed to create numerous scoring opportunities.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Celta Vigo",
-      "awayTeam": "Atlético Madrid",
-      "predictionType": "Away Win",
+      "predictionType": "Both Teams to Score - Yes",
       "confidencePct": 88,
-      "analysisNote": "Atlético's trademark defensive resilience combined with clinical counter-attacks makes them heavy favorites away from home.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Atalanta",
-      "awayTeam": "Napoli",
-      "predictionType": "Both Teams to Score",
-      "confidencePct": 89,
-      "analysisNote": "Both sides possess explosive attacking philosophies, making goals at both ends highly probable.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Bundesliga",
-      "homeTeam": "SC Freiburg",
-      "awayTeam": "VfB Stuttgart",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 92,
-      "analysisNote": "Stuttgart's aggressive pressing style clashes with Freiburg's direct attacking approach to produce an open game.",
-      "kickoffTimeDisplay": "FT"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Brighton & Hove Albion",
-      "awayTeam": "Ipswich Town",
-      "predictionType": "Home Win",
-      "confidencePct": 84,
-      "analysisNote": "Brighton's superior squad depth and possession-based system prove too much for the visitors.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Nottingham Forest",
-      "awayTeam": "Everton",
-      "predictionType": "Under 2.5 Goals",
-      "confidencePct": 78,
-      "analysisNote": "A cagey, defensive battle with limited clear-cut chances expected throughout.",
+      "analysisNote": "Two elite attacking units with high conversion rates in transition make a clean sheet unlikely for either side. Set-piece quality further boosts the scoring projection.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "UEFA Champions League",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Internazionale",
-      "predictionType": "Both Teams to Score",
-      "confidencePct": 82,
-      "analysisNote": "Dortmund's formidable home atmosphere pushes them forward, while Inter's sharp transitions ensure they strike back.",
+      "predictionType": "Internazionale +0.5 AH",
+      "confidencePct": 87,
+      "analysisNote": "Inter's structured midfield block neutralizes Dortmund's central progression. Their disciplined counter-pressing provides strong insurance on the Asian Handicap.",
       "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Deportivo",
-      "awayTeam": "Real Madrid",
-      "predictionType": "Away Win",
-      "confidencePct": 85,
-      "analysisNote": "Real Madrid command the tempo and outclass the hosts across all key positional battles.",
-      "kickoffTimeDisplay": "FT"
-    },
+    }
+  ],
+  "otherPredictions": [
     {
       "leagueLabel": "Serie A",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Bologna",
-      "predictionType": "Draw",
-      "confidencePct": 75,
-      "analysisNote": "Two evenly matched tactical midfields cancel each other out in a tightly contested stalemate.",
+      "homeTeam": "Atalanta",
+      "awayTeam": "Napoli",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 84,
+      "analysisNote": "Atalanta's aggressive man-to-man pressing creates open pitch scenarios that suit Napoli's pace on the flanks. Expect a high-tempo contest with plenty of shots on target.",
       "kickoffTimeDisplay": "FT"
     },
     {
       "leagueLabel": "Bundesliga",
-      "homeTeam": "1. FC Union Berlin",
-      "awayTeam": "TSG Hoffenheim",
-      "predictionType": "Home Win",
-      "confidencePct": 80,
-      "analysisNote": "Union Berlin leverages their defensive solidity to grind out a narrow victory on home turf.",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "VfB Stuttgart",
+      "predictionType": "VfB Stuttgart Draw No Bet",
+      "confidencePct": 82,
+      "analysisNote": "Stuttgart's superior ball progression and xG differential give them a slight edge in this Baden-Württemberg derby. Draw No Bet protects against a tight tactical stalemate.",
       "kickoffTimeDisplay": "FT"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Oklahoma City Thunder",
+      "predictionType": "Oklahoma City Thunder -4.5",
+      "confidencePct": 81,
+      "analysisNote": "Oklahoma City's perimeter defense and turnover creation directly exploit Atlanta's ball-handling weaknesses. The Thunder's net rating advantage holds up well on the road.",
+      "kickoffTimeDisplay": "Final"
     },
     {
       "leagueLabel": "NBA",
       "homeTeam": "Memphis Grizzlies",
       "awayTeam": "Phoenix Suns",
-      "predictionType": "Home Win",
-      "confidencePct": 83,
-      "analysisNote": "Memphis utilizes fast-break execution and perimeter defense to secure a comfortable home win.",
+      "predictionType": "Over 226.5 Total Points",
+      "confidencePct": 79,
+      "analysisNote": "Memphis's fast-paced transition offense pairs with Phoenix's elite half-court shot-making to push the total upward. Both teams project for high three-point volume.",
       "kickoffTimeDisplay": "Final"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Philadelphia Eagles",
+      "awayTeam": "Seattle Seahawks",
+      "predictionType": "Philadelphia Eagles -3.0",
+      "confidencePct": 77,
+      "analysisNote": "Philadelphia's offensive line advantage should dictate the ground game and control time of possession. Seattle's defense has struggled to contain mobile quarterbacks.",
+      "kickoffTimeDisplay": "Final"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Buffalo Bills",
+      "awayTeam": "Chicago Bears",
+      "predictionType": "Under 44.5 Total Points",
+      "confidencePct": 75,
+      "analysisNote": "Cold-weather conditions and strong defensive front-seven play favor a lower-scoring script. Both offenses may lean heavily on the run to avoid costly turnovers.",
+      "kickoffTimeDisplay": "Final"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Bologna",
+      "predictionType": "Fiorentina Win or Draw",
+      "confidencePct": 73,
+      "analysisNote": "Fiorentina's home record remains steady against mid-table opposition, backed by solid defensive organization. Bologna's away scoring output has dipped in recent weeks.",
+      "kickoffTimeDisplay": "FT"
     }
   ]
 }

@@ -1,9 +1,41 @@
 {
-  "generatedAtMs": 1797812677504,
+  "generatedAtMs": 1797849537454,
   "matches": {
-    "401873137": [],
-    "401910152": [],
-    "401910153": [],
-    "401910154": []
+    "401873139": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Hungarian NFL rights holder"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French NFL rights holder"
+      }
+    ],
+    "401879202": [
+      {
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "MENA Premier League broadcaster"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League broadcaster"
+      }
+    ],
+    "401882765": [
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "French LaLiga rights holder"
+      },
+      {
+        "tvgId": "beINSports3.qa@MENA",
+        "channelTitle": "beIN Sports 3 (720p)",
+        "reason": "MENA LaLiga rights holder"
+      }
+    ]
   }
 }
