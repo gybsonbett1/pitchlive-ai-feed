@@ -1,112 +1,52 @@
 {
-  "generatedAtMs": 1797887095400,
+  "generatedAtMs": 1797907310670,
   "matches": {
     "401873139": [
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "NFL French rights holder"
+        "reason": "International NFL broadcast carrier"
       },
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "NFL regional broadcaster"
-      }
-    ],
-    "401879202": [
-      {
-        "tvgId": "beINSports1.qa@MENA",
-        "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "Premier League MENA rights holder"
-      },
-      {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "Premier League regional broadcaster"
-      }
-    ],
-    "401882765": [
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "LaLiga French rights holder"
-      },
-      {
-        "tvgId": "beINSports2.qa@MENA",
-        "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "LaLiga MENA rights holder"
-      }
-    ],
-    "401910159": [
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "NBA French rights holder"
-      },
-      {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "NBA regional broadcaster"
-      }
-    ],
-    "401910160": [
-      {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "NBA French rights holder"
-      },
-      {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "NBA regional broadcaster"
-      }
-    ],
-    "401910161": [
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "NBA French rights holder"
-      },
-      {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "NBA regional broadcaster"
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "European NFL broadcast carrier"
       }
     ],
     "401910162": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "NBA French rights holder"
-      },
-      {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "NBA regional broadcaster"
-      }
-    ],
-    "401910163": [
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "NBA French rights holder"
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "International NBA broadcast carrier"
       },
       {
         "tvgId": "ArenaSport1.sk@SD",
         "channelTitle": "Arena Sport 1",
-        "reason": "NBA regional broadcaster"
+        "reason": "European NBA broadcast carrier"
       }
     ],
-    "401910164": [
+    "401910163": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "NBA French rights holder"
+        "tvgId": "beINSports2.qa@MENA",
+        "channelTitle": "beIN Sports 2 (720p)",
+        "reason": "International NBA broadcast carrier"
       },
       {
         "tvgId": "ArenaSport2.sk@SD",
         "channelTitle": "Arena Sport 2",
-        "reason": "NBA regional broadcaster"
+        "reason": "European NBA broadcast carrier"
+      }
+    ],
+    "401910164": [
+      {
+        "tvgId": "beINSports3.qa@MENA",
+        "channelTitle": "beIN Sports 3 (720p)",
+        "reason": "International NBA broadcast carrier"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Israeli NBA broadcast carrier"
       }
     ]
   }
