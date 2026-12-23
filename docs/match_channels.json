@@ -1,41 +1,17 @@
 {
-  "generatedAtMs": 1797989115295,
+  "generatedAtMs": 1798020292125,
   "matches": {
-    "401910169": [
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "Likely international NBA broadcaster"
-      },
-      {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "Regional European NBA broadcaster"
-      }
-    ],
-    "401910170": [
-      {
-        "tvgId": "beINSports1.qa@MENA",
-        "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "Likely international NBA broadcaster"
-      },
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "Likely international NBA broadcaster"
-      }
-    ],
-    "401910171": [
-      {
-        "tvgId": "beINSports1.qa@MENA",
-        "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "Likely international NBA broadcaster"
-      },
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "Likely international NBA broadcaster"
-      }
-    ]
+    "401873140": [],
+    "401873141": [],
+    "401873142": [],
+    "401873143": [],
+    "401873145": [],
+    "401873147": [],
+    "401878731": [],
+    "401878733": [],
+    "401878734": [],
+    "401878737": [],
+    "401879196": [],
+    "401879197": []
   }
 }
