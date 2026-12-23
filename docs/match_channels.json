@@ -1,52 +1,40 @@
 {
-  "generatedAtMs": 1797907310670,
+  "generatedAtMs": 1797989115295,
   "matches": {
-    "401873139": [
+    "401910169": [
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "International NFL broadcast carrier"
-      },
-      {
-        "tvgId": "Arena4.hu@SD",
-        "channelTitle": "Arena4",
-        "reason": "European NFL broadcast carrier"
-      }
-    ],
-    "401910162": [
-      {
-        "tvgId": "beINSports1.qa@MENA",
-        "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "International NBA broadcast carrier"
+        "reason": "Likely international NBA broadcaster"
       },
       {
         "tvgId": "ArenaSport1.sk@SD",
         "channelTitle": "Arena Sport 1",
-        "reason": "European NBA broadcast carrier"
+        "reason": "Regional European NBA broadcaster"
       }
     ],
-    "401910163": [
+    "401910170": [
       {
-        "tvgId": "beINSports2.qa@MENA",
-        "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "International NBA broadcast carrier"
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "Likely international NBA broadcaster"
       },
       {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "European NBA broadcast carrier"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "Likely international NBA broadcaster"
       }
     ],
-    "401910164": [
+    "401910171": [
       {
-        "tvgId": "beINSports3.qa@MENA",
-        "channelTitle": "beIN Sports 3 (720p)",
-        "reason": "International NBA broadcast carrier"
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "Likely international NBA broadcaster"
       },
       {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "Israeli NBA broadcast carrier"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "Likely international NBA broadcaster"
       }
     ]
   }

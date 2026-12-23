@@ -1,117 +1,117 @@
 {
-  "dateIso": "2026-12-22",
-  "generatedAtMs": 1797934610708,
-  "highlightSummary": "Today's quantitative slate features high-value edges across European football and North American pro leagues, headlined by Arsenal's home Champions League clash against Real Madrid and key NBA/NFL matchups.",
+  "dateIso": "2026-12-23",
+  "generatedAtMs": 1797989115295,
+  "highlightSummary": "Quantitative analysis of the December 23, 2026 slate reveals elite value opportunities across European football and North American basketball, leveraging recent tactical shifts and efficiency ratings.",
   "powerGames": [
     {
       "leagueLabel": "UEFA Champions League",
       "homeTeam": "Arsenal",
       "awayTeam": "Real Madrid",
-      "predictionType": "Home Win or Draw (1X)",
-      "confidencePct": 93,
-      "analysisNote": "Arsenal's defensive structure at the Emirates has yielded an elite xGA profile this campaign. Real Madrid's transition threat is mitigated by Arsenal's high counter-pressing efficiency.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
       "predictionType": "Over 2.5 Goals",
-      "confidencePct": 91,
-      "analysisNote": "Both sides rank in the top quartile for expected goals created and pace of play. High-line defensive setups on both ends project a high-scoring affair.",
-      "kickoffTimeDisplay": "FT"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "New York Knicks",
-      "predictionType": "Home Win",
-      "confidencePct": 89,
-      "analysisNote": "Cleveland's rim protection and half-court offensive rating give them a significant net-rating advantage at home. New York's road perimeter defense has struggled against elite pick-and-roll ball handlers.",
-      "kickoffTimeDisplay": "Final"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Buffalo Bills",
-      "awayTeam": "Chicago Bears",
-      "predictionType": "Home Win",
-      "confidencePct": 95,
-      "analysisNote": "Buffalo's EPA per play differential at home heavily outpaces Chicago's offensive efficiency. The Bears' pass protection faces a major mismatch against the Bills' defensive front.",
-      "kickoffTimeDisplay": "Final"
+      "confidencePct": 94,
+      "analysisNote": "Both sides possess elite attacking transitions that consistently generate high expected goals metrics. Expect an open tactical battle with multiple defensive lapses.",
+      "kickoffTimeDisplay": "20:00 GMT"
     },
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Atalanta",
       "awayTeam": "Napoli",
-      "predictionType": "Both Teams to Score (Yes)",
-      "confidencePct": 88,
-      "analysisNote": "Atalanta's aggressive man-to-man pressing creates high-variance transition opportunities for both squads. Napoli's attacking trio consistently generates high-quality chances in open space.",
-      "kickoffTimeDisplay": "FT"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "Internazionale",
-      "predictionType": "Under 3.5 Goals",
-      "confidencePct": 82,
-      "analysisNote": "Inter's compact 3-5-2 block limits central progression, forcing opponents into low-percentage wide crosses. Expect a tactical, controlled tempo.",
-      "kickoffTimeDisplay": "FT"
+      "predictionType": "BTTS - Yes",
+      "confidencePct": 91,
+      "analysisNote": "Atalanta's aggressive man-marking scheme leaves space for Napoli's rapid counter-attacks. Both teams score efficiently against top-tier opposition.",
+      "kickoffTimeDisplay": "19:45 GMT"
     },
     {
       "leagueLabel": "Bundesliga",
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfB Stuttgart",
-      "predictionType": "Away Win or Draw (X2)",
-      "confidencePct": 79,
-      "analysisNote": "Stuttgart's superior ball progression and expected threat metrics travel well against mid-table opposition. Freiburg's set-piece reliance may not be enough to secure all three points.",
-      "kickoffTimeDisplay": "FT"
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 89,
+      "analysisNote": "Stuttgart's vertical passing game meets Freiburg's high-pressing block, leading to high turnover rates in dangerous areas and frequent scoring opportunities.",
+      "kickoffTimeDisplay": "17:30 GMT"
     },
     {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Athletic Club",
-      "awayTeam": "Real Betis",
-      "predictionType": "Home Win",
-      "confidencePct": 84,
-      "analysisNote": "San Mamés remains a fortress where Athletic Club's physicality and direct wing play overwhelm visitors. Betis's injury-hit midfield struggles to absorb sustained pressure.",
-      "kickoffTimeDisplay": "FT"
+      "leagueLabel": "Premier League",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Aston Villa",
+      "predictionType": "Chelsea Win",
+      "confidencePct": 88,
+      "analysisNote": "Chelsea maintain a superior home xG differential and strong depth in midfield. Villa struggle defensively against fluid positional attacks on the road.",
+      "kickoffTimeDisplay": "20:00 GMT"
     },
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Minnesota Timberwolves",
-      "awayTeam": "Phoenix Suns",
-      "predictionType": "Home Win",
-      "confidencePct": 77,
-      "analysisNote": "Minnesota's length on the perimeter disrupts Phoenix's midrange-heavy offense. The Timberwolves' rebounding edge should generate crucial second-chance points.",
-      "kickoffTimeDisplay": "Final"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Philadelphia Eagles",
-      "awayTeam": "Seattle Seahawks",
-      "predictionType": "Home Win",
-      "confidencePct": 83,
-      "analysisNote": "Philadelphia's offensive line dominance dictates the time of possession and red-zone conversion rate. Seattle's run defense is vulnerable to sustained inside-zone schemes.",
-      "kickoffTimeDisplay": "Final"
-    },
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Dallas Mavericks",
+      "predictionType": "Over Total Points",
+      "confidencePct": 87,
+      "analysisNote": "Both franchises rank in the top tier for pace and perimeter efficiency. Defensive rotations are expected to be tested severely.",
+      "kickoffTimeDisplay": "10:30 PM EST"
+    }
+  ],
+  "otherPredictions": [
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Fiorentina",
       "awayTeam": "Bologna",
       "predictionType": "Under 2.5 Goals",
+      "confidencePct": 84,
+      "analysisNote": "Tear-tight midfield setups suggest a low-possession affair with limited high-danger chances.",
+      "kickoffTimeDisplay": "17:30 GMT"
+    },
+    {
+      "leagueLabel": "Bundesliga",
+      "homeTeam": "1. FC Union Berlin",
+      "awayTeam": "TSG Hoffenheim",
+      "predictionType": "Union Berlin +0.5 Asian Handicap",
+      "confidencePct": 82,
+      "analysisNote": "Union's defensive block at home remains tough to break down for an inconsistent Hoffenheim attack.",
+      "kickoffTimeDisplay": "17:30 GMT"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "Torino",
+      "awayTeam": "Cagliari",
+      "predictionType": "Torino Win",
+      "confidencePct": 80,
+      "analysisNote": "Torino's tactical discipline gives them the edge against a Cagliari side prone to late defensive errors.",
+      "kickoffTimeDisplay": "15:00 GMT"
+    },
+    {
+      "leagueLabel": "Serie A",
+      "homeTeam": "Genoa",
+      "awayTeam": "Udinese",
+      "predictionType": "Draw",
+      "confidencePct": 78,
+      "analysisNote": "Statistical metrics show these teams cancelling each other out across recent historical meetings.",
+      "kickoffTimeDisplay": "15:00 GMT"
+    },
+    {
+      "leagueLabel": "Bundesliga",
+      "homeTeam": "Schalke 04",
+      "awayTeam": "Borussia Mönchengladbach",
+      "predictionType": "BTTS - Yes",
+      "confidencePct": 76,
+      "analysisNote": "Vulnerable defensive units on both sides point toward an exchange of goals.",
+      "kickoffTimeDisplay": "19:30 GMT"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "Internazionale",
+      "predictionType": "Inter +0.25 Asian Handicap",
       "confidencePct": 75,
-      "analysisNote": "Both clubs prioritize defensive organization and midfield control, resulting in low-event matches. Expect a tight tactical battle decided by fine margins.",
-      "kickoffTimeDisplay": "FT"
+      "analysisNote": "Inter's tactical shape away from home provides strong defensive resilience.",
+      "kickoffTimeDisplay": "20:00 GMT"
     },
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Chicago Bulls",
-      "predictionType": "Home Win",
-      "confidencePct": 80,
-      "analysisNote": "Miami's zone defense schemes consistently force Chicago into late-clock contested jumpers. The Heat's home-court execution in clutch minutes provides a reliable edge.",
-      "kickoffTimeDisplay": "Final"
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Detroit Pistons",
+      "predictionType": "Thunder -7.5",
+      "confidencePct": 73,
+      "analysisNote": "Thunder boast superior defensive rating metrics and transition execution against rebuilding squads.",
+      "kickoffTimeDisplay": "07:00 PM EST"
     }
   ]
 }
