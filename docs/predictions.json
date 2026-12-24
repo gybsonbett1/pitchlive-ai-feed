@@ -1,34 +1,34 @@
 {
-  "dateIso": "2026-12-23",
-  "generatedAtMs": 1798052450918,
-  "highlightSummary": "Strongest quantitative edges on December 23rd center on Premier League favorites Liverpool and Tottenham, alongside NBA home-court mismatches in Boston and Cleveland. Holiday NFL matchups also present clear totals and spread value.",
+  "dateIso": "2026-12-24",
+  "generatedAtMs": 1798075819279,
+  "highlightSummary": "Today's slate features strong Premier League and NFL matchups, highlighted by Liverpool's trip to Hull City and the Philadelphia Eagles hosting the Houston Texans. Live NBA action also offers value on high-efficiency favorites.",
   "powerGames": [
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Portland Trail Blazers",
-      "predictionType": "Boston Celtics -11.5",
-      "confidencePct": 94,
-      "analysisNote": "Boston's elite net rating at TD Garden creates a massive mismatch against Portland's bottom-tier road defense. Expect the Celtics to control the pace and pull away early.",
-      "kickoffTimeDisplay": "12/23 - 7:30 PM EST"
-    },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Hull City",
       "awayTeam": "Liverpool",
-      "predictionType": "Liverpool ML",
-      "confidencePct": 92,
-      "analysisNote": "Liverpool's high-pressing attack and superior squad depth should overwhelm Hull City's backline. Quantitative models project a comfortable multi-goal away victory.",
+      "predictionType": "Away Win",
+      "confidencePct": 93,
+      "analysisNote": "Liverpool's attacking depth and superior expected goals differential give them a commanding edge over Hull City. Expect the visitors to control possession and secure a comfortable victory.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "Cleveland Cavaliers",
-      "predictionType": "Cleveland Cavaliers -9.5",
+      "leagueLabel": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
+      "predictionType": "Home Win",
       "confidencePct": 90,
-      "analysisNote": "Cleveland holds a significant efficiency advantage on both ends of the floor against a rebuilding Washington roster. The Cavaliers' interior scoring should dominate the paint.",
-      "kickoffTimeDisplay": "12/23 - 7:00 PM EST"
+      "analysisNote": "Aston Villa boast a formidable home record and high pressing efficiency against promoted sides. Leeds United's aggressive style leaves spaces that Villa's attackers can exploit.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NFL",
+      "homeTeam": "Denver Broncos",
+      "awayTeam": "Buffalo Bills",
+      "predictionType": "Away Win",
+      "confidencePct": 89,
+      "analysisNote": "Buffalo's balanced offense and red-zone efficiency should overwhelm Denver's secondary. The Bills hold a clear advantage in quarterback play and third-down conversion rate.",
+      "kickoffTimeDisplay": "12/25 - 4:30 PM EST"
     },
     {
       "leagueLabel": "Premier League",
@@ -36,82 +36,82 @@
       "awayTeam": "AFC Bournemouth",
       "predictionType": "Over 2.5 Goals",
       "confidencePct": 88,
-      "analysisNote": "Both sides favor vertical, high-tempo transitions that consistently generate high expected goals. Tottenham's home attacking volume makes the over a strong play.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Denver Broncos",
-      "awayTeam": "Buffalo Bills",
-      "predictionType": "Buffalo Bills -3.5",
-      "confidencePct": 87,
-      "analysisNote": "Buffalo's offensive explosiveness and red-zone efficiency give them a clear edge over Denver's defense. The Bills' passing attack should dictate terms in a key AFC matchup.",
-      "kickoffTimeDisplay": "12/25 - 4:30 PM EST"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Leeds United",
-      "predictionType": "Aston Villa ML",
-      "confidencePct": 83,
-      "analysisNote": "Aston Villa's structured buildup at Villa Park gives them a reliable edge against Leeds United's aggressive pressing. Villa should capitalize on counter-attacking spaces.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Charlotte Hornets",
-      "predictionType": "Under 218.5 Points",
-      "confidencePct": 81,
-      "analysisNote": "Orlando's physical half-court defense slows down opponents and limits transition opportunities. Expect a gritty, lower-scoring affair in Central Florida.",
-      "kickoffTimeDisplay": "12/23 - 7:00 PM EST"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton & Hove Albion",
-      "predictionType": "BTTS - Yes",
-      "confidencePct": 79,
-      "analysisNote": "Both teams create quality chances from wide areas while remaining vulnerable to quick counters. Backing both teams to score aligns with their recent xG trends.",
+      "analysisNote": "Both sides favor an open, high-tempo approach that consistently produces high-scoring affairs. Tottenham's attacking firepower combined with Bournemouth's counter-attacking threat points to plenty of goals.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Philadelphia Eagles",
       "awayTeam": "Houston Texans",
-      "predictionType": "Philadelphia Eagles -4.0",
-      "confidencePct": 78,
-      "analysisNote": "Philadelphia's dominant offensive line and ground game should wear down Houston's front seven. Home-field advantage on Christmas Eve further bolsters the Eagles.",
+      "predictionType": "Home Win",
+      "confidencePct": 87,
+      "analysisNote": "Philadelphia's dominant offensive line and rushing attack match up favorably against Houston's front seven. Playing at home in primetime, the Eagles are well-positioned to control the clock.",
       "kickoffTimeDisplay": "12/24 - 8:15 PM EST"
-    },
+    }
+  ],
+  "otherPredictions": [
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Miami Heat",
-      "awayTeam": "Chicago Bulls",
-      "predictionType": "Miami Heat ML",
-      "confidencePct": 76,
-      "analysisNote": "Miami's disciplined defensive rotations and half-court execution give them the upper hand at home. Chicago's perimeter inconsistency makes them vulnerable late.",
-      "kickoffTimeDisplay": "12/23 - 7:30 PM EST"
-    },
-    {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Everton",
-      "awayTeam": "Sunderland",
-      "predictionType": "Under 2.5 Goals",
-      "confidencePct": 75,
-      "analysisNote": "Everton's compact defensive block at home typically suppresses total match scoring. Expect a tight, tactical contest with limited clear-cut chances.",
-      "kickoffTimeDisplay": "Scheduled"
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Portland Trail Blazers",
+      "predictionType": "Home Win",
+      "confidencePct": 85,
+      "analysisNote": "Boston's superior three-point shooting and defensive versatility give them a clear edge at home. Portland will struggle to keep pace with the Celtics' perimeter depth.",
+      "kickoffTimeDisplay": "2:30 - 2nd"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Chicago Bears",
       "awayTeam": "Green Bay Packers",
-      "predictionType": "Green Bay Packers -2.5",
-      "confidencePct": 73,
-      "analysisNote": "Green Bay's balanced offense and superior quarterback play give them a slight edge in this divisional rivalry. Expect the Packers to control possession in cold conditions.",
+      "predictionType": "Away Win",
+      "confidencePct": 84,
+      "analysisNote": "Green Bay's passing attack and turnover differential give them the upper hand in this divisional matchup. Chicago's offense may struggle to sustain drives against the Packers' pass rush.",
       "kickoffTimeDisplay": "12/25 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "predictionType": "Home Win",
+      "confidencePct": 82,
+      "analysisNote": "Everton's defensive organization at home makes them tough to break down against Sunderland. A disciplined performance should see the Toffees edge out a narrow win.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Cleveland Cavaliers",
+      "predictionType": "Away Win",
+      "confidencePct": 81,
+      "analysisNote": "Cleveland's interior defense and half-court execution outclass Washington's rotation. Expect the Cavaliers to pull away as the game progresses.",
+      "kickoffTimeDisplay": "9:02 - 3rd"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton & Hove Albion",
+      "predictionType": "Both Teams to Score (Yes)",
+      "confidencePct": 80,
+      "analysisNote": "Both Fulham and Brighton create high-quality chances consistently while remaining vulnerable in transition. Backing both sides to find the net offers strong value.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "predictionType": "Away Win",
+      "confidencePct": 78,
+      "analysisNote": "Brentford's Premier League experience and set-piece efficiency give them an advantage on the road. Ipswich will compete hard, but Brentford's clinical finishing should prove decisive.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "Chicago Bulls",
+      "predictionType": "Home Win",
+      "confidencePct": 76,
+      "analysisNote": "Miami's structured half-court defense and home-court discipline give them the edge over Chicago. The Heat are well-equipped to limit the Bulls' transition scoring.",
+      "kickoffTimeDisplay": "3:10 - 2nd"
     }
   ]
 }

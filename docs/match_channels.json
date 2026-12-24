@@ -1,220 +1,220 @@
 {
-  "generatedAtMs": 1798052450918,
+  "generatedAtMs": 1798075819279,
   "matches": {
     "401873140": [
       {
         "tvgId": "Arena4.hu@SD",
         "channelTitle": "Arena4",
-        "reason": "Hungarian NFL broadcaster"
+        "reason": "Official NFL broadcaster in Hungary"
       },
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "French NFL broadcaster"
+        "reason": "Broadcasts NFL games in France"
       }
     ],
     "401873141": [
       {
         "tvgId": "Arena4.hu@SD",
         "channelTitle": "Arena4",
-        "reason": "Hungarian NFL broadcaster"
+        "reason": "Official NFL broadcaster in Hungary"
       },
       {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "Israeli NFL broadcaster"
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Broadcasts NFL games in France"
       }
     ],
     "401873142": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "French NFL broadcaster"
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "Broadcasts NFL games in France"
       },
       {
-        "tvgId": "5Live.il@SD",
-        "channelTitle": "5Live (1080p)",
-        "reason": "Israeli NFL broadcaster"
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Broadcasts NFL games in Israel"
       }
     ],
     "401873143": [
       {
         "tvgId": "Arena4.hu@SD",
         "channelTitle": "Arena4",
-        "reason": "Hungarian NFL broadcaster"
-      },
-      {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "French NFL broadcaster"
-      }
-    ],
-    "401873145": [
-      {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "Israeli NFL broadcaster"
-      },
-      {
-        "tvgId": "Arena4.hu@SD",
-        "channelTitle": "Arena4",
-        "reason": "Hungarian NFL broadcaster"
-      }
-    ],
-    "401873147": [
-      {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "French NFL broadcaster"
+        "reason": "Official NFL broadcaster in Hungary"
       },
       {
         "tvgId": "5Live.il@SD",
         "channelTitle": "5Live (1080p)",
-        "reason": "Israeli NFL broadcaster"
+        "reason": "Broadcasts NFL games in Israel"
+      }
+    ],
+    "401873145": [
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Broadcasts NFL games in France"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Broadcasts NFL games in Europe"
+      }
+    ],
+    "401873147": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Official NFL broadcaster in Hungary"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "Broadcasts NFL games in France"
       }
     ],
     "401878731": [
       {
         "tvgId": "beINSports1.qa@MENA",
         "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Major Premier League broadcaster in MENA"
       },
       {
         "tvgId": "5Sport.il@SD",
         "channelTitle": "5Sport",
-        "reason": "Israeli Premier League broadcaster"
+        "reason": "Broadcasts Premier League matches in Israel"
       }
     ],
     "401878733": [
       {
         "tvgId": "beINSports2.qa@MENA",
         "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Major Premier League broadcaster in MENA"
       },
       {
-        "tvgId": "beINSports1.qa@France",
-        "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "French sports network"
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Carries Premier League matches in Europe"
       }
     ],
     "401878734": [
       {
         "tvgId": "beINSports3.qa@MENA",
         "channelTitle": "beIN Sports 3 (720p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Carries Premier League fixtures in MENA"
       },
       {
-        "tvgId": "beINSports2Turk.tr@SD",
-        "channelTitle": "beIN Sports 2 Turk (1080p)",
-        "reason": "Turkish Premier League broadcaster"
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Carries Premier League matches in Europe"
       }
     ],
     "401878737": [
       {
         "tvgId": "beINSports1.qa@MENA",
         "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Major Premier League broadcaster in MENA"
       },
       {
         "tvgId": "ArenaSport1Premium.si@SD",
         "channelTitle": "Arena Sport 1 Premium",
-        "reason": "Balkans Premier League broadcaster"
+        "reason": "Carries Premier League matches in Europe"
       }
     ],
     "401879196": [
       {
         "tvgId": "beINSports4.qa@MENA",
         "channelTitle": "beIN Sports 4 (1080p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Carries Premier League fixtures in MENA"
       },
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European Premier League broadcaster"
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Carries Premier League matches in Balkans"
       }
     ],
     "401879197": [
       {
         "tvgId": "beINSports2.qa@MENA",
         "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "MENA Premier League broadcaster"
+        "reason": "Major Premier League broadcaster in MENA"
       },
       {
-        "tvgId": "beINSports1Turk.tr@SD",
-        "channelTitle": "beIN Sports 1 Turk (1080p)",
-        "reason": "Turkish Premier League broadcaster"
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Carries Premier League matches in Europe"
       }
     ],
     "401910172": [
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "French NBA broadcaster"
+        "reason": "Official NBA broadcaster in France"
       },
       {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "Israeli NBA broadcaster"
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Broadcasts NBA games in Europe"
       }
     ],
     "401910173": [
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "French NBA broadcaster"
+        "reason": "Official NBA broadcaster in France"
       },
       {
         "tvgId": "5Live.il@SD",
         "channelTitle": "5Live (1080p)",
-        "reason": "Israeli NBA broadcaster"
+        "reason": "Broadcasts NBA games in Israel"
       }
     ],
     "401910174": [
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European NBA broadcaster"
-      },
-      {
         "tvgId": "beINSports1.qa@MENA",
         "channelTitle": "beIN Sports 1 (720p)",
-        "reason": "MENA NBA broadcaster"
+        "reason": "Broadcasts NBA games in MENA"
+      },
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Broadcasts NBA games in Israel"
       }
     ],
     "401910175": [
       {
         "tvgId": "beINSports1.qa@France",
         "channelTitle": "beIN Sports 1 France (1080p)",
-        "reason": "French NBA broadcaster"
+        "reason": "Official NBA broadcaster in France"
       },
       {
         "tvgId": "ArenaSport2.sk@SD",
         "channelTitle": "Arena Sport 2",
-        "reason": "European NBA broadcaster"
+        "reason": "Broadcasts NBA games in Europe"
       }
     ],
     "401910176": [
       {
-        "tvgId": "5Sport4K.il@SD",
-        "channelTitle": "5Sport 4K (1080p)",
-        "reason": "Israeli NBA broadcaster"
-      },
-      {
-        "tvgId": "beINSports2.qa@MENA",
-        "channelTitle": "beIN Sports 2 (720p)",
-        "reason": "MENA NBA broadcaster"
-      }
-    ],
-    "401910177": [
-      {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "French NBA broadcaster"
+        "reason": "Official NBA broadcaster in France"
       },
       {
         "tvgId": "5Plus.il@SD",
         "channelTitle": "5Plus (1080p)",
-        "reason": "Israeli NBA broadcaster"
+        "reason": "Broadcasts NBA games in Israel"
+      }
+    ],
+    "401910177": [
+      {
+        "tvgId": "beINSports2.qa@MENA",
+        "channelTitle": "beIN Sports 2 (720p)",
+        "reason": "Broadcasts NBA games in MENA"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Broadcasts NBA games in Europe"
       }
     ]
   }
