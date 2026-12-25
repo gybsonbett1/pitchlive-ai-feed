@@ -1,33 +1,33 @@
 {
   "dateIso": "2026-12-25",
-  "generatedAtMs": 1798195019931,
-  "highlightSummary": "Christmas Day 2026 features a loaded slate across the Premier League, NBA, and NFL, with high-confidence edges identified in Boston's home dominance, Liverpool's road superiority, and Buffalo's offensive efficiency.",
+  "generatedAtMs": 1798224248448,
+  "highlightSummary": "Christmas Day features a stacked slate across the Premier League, NBA, and NFL, highlighted by Liverpool visiting Hull City, Celtics hosting the Heat, and the Bills traveling to Denver.",
   "powerGames": [
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Boston Celtics",
-      "awayTeam": "Miami Heat",
-      "predictionType": "Home Win (-6.5)",
-      "confidencePct": 93,
-      "analysisNote": "Boston's perimeter defense and home net rating give them a decisive edge against a Miami squad struggling with half-court scoring efficiency.",
-      "kickoffTimeDisplay": "12/25 - 2:30 PM EST"
-    },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Hull City",
       "awayTeam": "Liverpool",
-      "predictionType": "Away Win & Over 2.5 Goals",
-      "confidencePct": 91,
-      "analysisNote": "Liverpool's attacking depth and pressing metrics heavily outclass Hull City's defensive structure, projecting a comfortable away victory.",
+      "predictionType": "Away Win",
+      "confidencePct": 94,
+      "analysisNote": "Liverpool's attacking depth and pressing intensity should overwhelm Hull City's backline. Expect the visitors to control possession and secure a comfortable victory.",
       "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Miami Heat",
+      "predictionType": "Home Win",
+      "confidencePct": 91,
+      "analysisNote": "Boston's perimeter shooting and home-court advantage give them a clear edge over Miami. Their defensive versatility should limit the Heat's half-court offense.",
+      "kickoffTimeDisplay": "12/25 - 2:30 PM EST"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Denver Broncos",
       "awayTeam": "Buffalo Bills",
-      "predictionType": "Away Win (-3.5)",
+      "predictionType": "Away Win",
       "confidencePct": 89,
-      "analysisNote": "Buffalo's top-tier EPA per play on offense and red-zone conversion rate should overwhelm Denver's secondary in key passing downs.",
+      "analysisNote": "Buffalo's balanced offensive attack and quarterback mobility pose major problems for Denver's defense. The Bills have the edge in red-zone efficiency.",
       "kickoffTimeDisplay": "12/25 - 4:30 PM EST"
     },
     {
@@ -36,82 +36,82 @@
       "awayTeam": "Leeds United",
       "predictionType": "Home Win",
       "confidencePct": 88,
-      "analysisNote": "Aston Villa's strong home xG differential and midfield control position them well to capitalize on Leeds United's high-line vulnerabilities.",
+      "analysisNote": "Aston Villa are formidable at home and should exploit Leeds United's aggressive defensive line. Villa's midfield control will be decisive.",
       "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Minnesota Timberwolves",
-      "awayTeam": "Oklahoma City Thunder",
-      "predictionType": "Under 224.5 Total Points",
-      "confidencePct": 87,
-      "analysisNote": "Both clubs rank near the top of the league in defensive rating and rim protection, pointing toward a physical, half-court battle.",
-      "kickoffTimeDisplay": "12/25 - 8:00 PM EST"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "New York Knicks",
-      "awayTeam": "San Antonio Spurs",
-      "predictionType": "Home Win (-5.0)",
-      "confidencePct": 83,
-      "analysisNote": "New York's rebounding advantage and disciplined rotation should wear down San Antonio in the second half.",
-      "kickoffTimeDisplay": "12/25 - 12:00 PM EST"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Chicago Bears",
-      "awayTeam": "Green Bay Packers",
-      "predictionType": "Away Win",
-      "confidencePct": 81,
-      "analysisNote": "Green Bay's balanced rushing attack and third-down efficiency give them a slight edge in a cold-weather divisional matchup.",
-      "kickoffTimeDisplay": "12/25 - 1:00 PM EST"
     },
     {
       "leagueLabel": "Premier League",
       "homeTeam": "Tottenham Hotspur",
       "awayTeam": "AFC Bournemouth",
-      "predictionType": "Both Teams to Score - Yes",
-      "confidencePct": 80,
-      "analysisNote": "Tottenham's aggressive attacking posture leaves space in transition, which Bournemouth's wingers are well-equipped to exploit.",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 87,
+      "analysisNote": "Both sides favor an open, high-tempo style of play that consistently produces scoring chances. Expect goals at both ends in an entertaining clash.",
       "kickoffTimeDisplay": "Scheduled"
-    },
+    }
+  ],
+  "otherPredictions": [
     {
       "leagueLabel": "NBA",
-      "homeTeam": "Los Angeles Lakers",
-      "awayTeam": "Philadelphia 76ers",
-      "predictionType": "Over 226.5 Total Points",
-      "confidencePct": 78,
-      "analysisNote": "Both teams generate high free-throw rates and play at an above-average pace, supporting a high-scoring Christmas Day showcase.",
-      "kickoffTimeDisplay": "12/25 - 5:00 PM EST"
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Oklahoma City Thunder",
+      "predictionType": "Away Win",
+      "confidencePct": 83,
+      "analysisNote": "Oklahoma City's pace and ball movement can stretch Minnesota's interior defense. The Thunder's young core thrives in high-profile matchups.",
+      "kickoffTimeDisplay": "12/25 - 8:00 PM EST"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Seattle Seahawks",
       "awayTeam": "Los Angeles Rams",
-      "predictionType": "Under 47.5 Total Points",
-      "confidencePct": 76,
-      "analysisNote": "Familiarity between these NFC West rivals and strong pass-rush units should limit explosive plays.",
+      "predictionType": "Home Win",
+      "confidencePct": 81,
+      "analysisNote": "Seattle's home crowd and strong secondary give them a slight edge in this NFC West battle. Expect a tight game decided by late-game execution.",
       "kickoffTimeDisplay": "12/25 - 8:15 PM EST"
     },
     {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton & Hove Albion",
-      "predictionType": "Draw or Away Win",
-      "confidencePct": 75,
-      "analysisNote": "Brighton's possession-based buildup and chance creation metrics give them a reliable floor on the road at Craven Cottage.",
-      "kickoffTimeDisplay": "Scheduled"
+      "leagueLabel": "NBA",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Philadelphia 76ers",
+      "predictionType": "Over 224.5 Points",
+      "confidencePct": 79,
+      "analysisNote": "Both teams feature elite interior scorers who draw fouls at a high rate. Expect a fast-paced contest with plenty of free throws and transition buckets.",
+      "kickoffTimeDisplay": "12/25 - 5:00 PM EST"
     },
     {
       "leagueLabel": "NBA",
       "homeTeam": "Golden State Warriors",
       "awayTeam": "Denver Nuggets",
-      "predictionType": "Away Win (-2.5)",
-      "confidencePct": 74,
-      "analysisNote": "Denver's interior scoring and playmaking efficiency should edge out Golden State's perimeter-reliant offense.",
+      "predictionType": "Away Win",
+      "confidencePct": 78,
+      "analysisNote": "Denver's size and half-court execution give them a matchup advantage against Golden State. The Nuggets should control the glass.",
       "kickoffTimeDisplay": "12/25 - 10:30 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton & Hove Albion",
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 77,
+      "analysisNote": "Fulham's home attacking threat meets a Brighton side that rarely sits back. Both defenses have shown vulnerability to quick transitions.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 75,
+      "analysisNote": "Everton's compact defensive structure at home should limit Sunderland's clear-cut chances. A disciplined, low-scoring affair is likely.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "predictionType": "Away Win",
+      "confidencePct": 74,
+      "analysisNote": "Brentford's set-piece prowess and counter-attacking speed should trouble Ipswich Town. The visitors have the experience to grind out three points.",
+      "kickoffTimeDisplay": "Scheduled"
     }
   ]
 }
