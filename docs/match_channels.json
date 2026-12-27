@@ -1,12 +1,125 @@
 {
-  "generatedAtMs": 1798321901662,
+  "generatedAtMs": 1798350481871,
   "matches": {
-    "401873145": [],
-    "401873147": [],
-    "401910188": [],
-    "401910189": [],
-    "401910190": [],
-    "401910191": [],
-    "401910192": []
+    "401873144": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401873146": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401873148": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401873149": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401873150": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401873151": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "International NFL broadcaster in Hungary"
+      }
+    ],
+    "401874986": [
+      {
+        "tvgId": "ArenaSportPremiumM3.mk@SD",
+        "channelTitle": "Arena Sport Premium M3",
+        "reason": "Regional Serie A broadcaster"
+      }
+    ],
+    "401875014": [
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Serie A broadcaster"
+      }
+    ],
+    "401875042": [
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional Serie A broadcaster"
+      }
+    ],
+    "401875057": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional Serie A broadcaster"
+      }
+    ],
+    "401875076": [
+      {
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Regional Serie A broadcaster"
+      }
+    ],
+    "401882748": [
+      {
+        "tvgId": "beINSports3.qa@MENA",
+        "channelTitle": "beIN Sports 3 (720p)",
+        "reason": "International LaLiga broadcaster in MENA"
+      }
+    ],
+    "401882750": [
+      {
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "International LaLiga broadcaster in MENA"
+      },
+      {
+        "tvgId": "beINSports1.qa@France",
+        "channelTitle": "beIN Sports 1 France (1080p)",
+        "reason": "International LaLiga broadcaster in France"
+      }
+    ],
+    "401882753": [
+      {
+        "tvgId": "beINSports2.qa@MENA",
+        "channelTitle": "beIN Sports 2 (720p)",
+        "reason": "International LaLiga broadcaster in MENA"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "International LaLiga broadcaster in France"
+      }
+    ],
+    "401882754": [
+      {
+        "tvgId": "beINSports1.qa@MENA",
+        "channelTitle": "beIN Sports 1 (720p)",
+        "reason": "International LaLiga broadcaster in MENA"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional LaLiga broadcaster in Balkans"
+      }
+    ]
   }
 }
