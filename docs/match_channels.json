@@ -1,4 +1,173 @@
 {
-  "generatedAtMs": 1798400957642,
-  "matches": {}
+  "generatedAtMs": 1798420066451,
+  "matches": {
+    "401874986": [
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Premium sports channel for Serie A"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM3.mk@SD",
+        "channelTitle": "Arena Sport Premium M3",
+        "reason": "Regional sports channel for Serie A"
+      }
+    ],
+    "401875014": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "European sports channel airing Serie A"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Secondary sports channel for Serie A"
+      }
+    ],
+    "401875042": [
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "European sports channel airing Serie A"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional sports channel for Serie A"
+      }
+    ],
+    "401875057": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "European sports channel airing Serie A"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Premium sports channel for Serie A"
+      }
+    ],
+    "401875076": [
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "European sports channel airing Serie A"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Regional sports channel for Serie A"
+      }
+    ],
+    "401882748": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "International sports network carrying LaLiga"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French broadcaster for LaLiga matches"
+      }
+    ],
+    "401882750": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "International sports network carrying LaLiga"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French broadcaster for LaLiga matches"
+      }
+    ],
+    "401882753": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "International sports network carrying LaLiga"
+      },
+      {
+        "tvgId": "beINSPORTSXTRAenEspanol.us@SD",
+        "channelTitle": "beIN SPORTS XTRA en Espanol (1080p)",
+        "reason": "Spanish sports channel for LaLiga"
+      }
+    ],
+    "401882754": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "International sports network carrying LaLiga"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French broadcaster for LaLiga matches"
+      }
+    ],
+    "401910196": [
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "International sports channel airing NBA"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "French broadcaster for NBA games"
+      }
+    ],
+    "401910197": [
+      {
+        "tvgId": "5Plus.il@SD",
+        "channelTitle": "5Plus (1080p)",
+        "reason": "International sports channel airing NBA"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "European sports channel airing NBA"
+      }
+    ],
+    "401910198": [
+      {
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "High-definition sports channel for NBA"
+      },
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "International sports network airing NBA"
+      }
+    ],
+    "401910199": [
+      {
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Live sports channel airing NBA"
+      },
+      {
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "European sports channel airing NBA"
+      }
+    ],
+    "401910200": [
+      {
+        "tvgId": "5Stars.il@SD",
+        "channelTitle": "5Stars (1080p)",
+        "reason": "International sports channel airing NBA"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Premium sports channel airing NBA"
+      }
+    ]
+  }
 }
