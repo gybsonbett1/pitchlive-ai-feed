@@ -1,117 +1,117 @@
 {
   "dateIso": "2026-12-28",
-  "generatedAtMs": 1798420066451,
-  "highlightSummary": "Quantitative models for December 28, 2026 highlight key upcoming fixtures across LaLiga, Serie A, and select high-confidence matchups.",
+  "generatedAtMs": 1798497003620,
+  "highlightSummary": "High-confidence model projections for December 28, 2026 feature marquee Premier League battles, intense LaLiga derbies, and crucial NBA and NFL matchups.",
   "powerGames": [
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Everton",
+      "awayTeam": "Manchester City",
+      "predictionType": "Away Win & Over 2.5 Goals",
+      "confidencePct": 94,
+      "analysisNote": "Manchester City's superior midfield depth creates persistent tactical pressure against a defensively stretched Everton side.",
+      "kickoffTimeDisplay": "15:00 GMT"
+    },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Espanyol",
       "awayTeam": "Barcelona",
       "predictionType": "Away Win",
-      "confidencePct": 94,
-      "analysisNote": "Barcelona holds a massive tactical advantage in possession metrics and xG differential against local rivals Espanyol. Expect the visitors to control tempo from the opening whistle.",
-      "kickoffTimeDisplay": "21:00 CET"
+      "confidencePct": 92,
+      "analysisNote": "Barcelona's high-pressing attacking trident routinely breaks down Espanyol's defensive block in territorial transitions.",
+      "kickoffTimeDisplay": "20:00 GMT"
     },
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Monza",
       "awayTeam": "AC Milan",
       "predictionType": "Away Win",
-      "confidencePct": 92,
-      "analysisNote": "AC Milan's recent run of form and superior squad depth heavily favor an away victory against a struggling Monza side.",
-      "kickoffTimeDisplay": "20:45 CET"
+      "confidencePct": 89,
+      "analysisNote": "AC Milan maintains exceptional xG differentials on the road, outclassing Monza's compact low-block scheme.",
+      "kickoffTimeDisplay": "19:45 GMT"
     },
     {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Rayo Vallecano",
-      "awayTeam": "Atlético Madrid",
-      "predictionType": "Under 2.5 Goals",
-      "confidencePct": 90,
-      "analysisNote": "Diego Simeone's defensive structure combined with Rayo's compact low block points toward a tightly contested, low-scoring affair.",
-      "kickoffTimeDisplay": "14:00 CET"
+      "leagueLabel": "NBA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Cleveland Cavaliers",
+      "predictionType": "Home Win -4.5",
+      "confidencePct": 91,
+      "analysisNote": "The Celtics perimeter shooting gravity and elite defensive rating give them a decisive edge at TD Garden.",
+      "kickoffTimeDisplay": "12/28 - 8:00 PM EST"
     },
     {
-      "leagueLabel": "Serie A",
-      "homeTeam": "AS Roma",
-      "awayTeam": "Frosinone",
-      "predictionType": "Home Win",
-      "confidencePct": 88,
-      "analysisNote": "Roma's home dominance at the Stadio Olimpico gives them a distinct edge over an outmatched Frosinone defense.",
-      "kickoffTimeDisplay": "18:00 CET"
+      "leagueLabel": "NFL",
+      "homeTeam": "Detroit Lions",
+      "awayTeam": "New York Giants",
+      "predictionType": "Home Win -6.5",
+      "confidencePct": 95,
+      "analysisNote": "Detroit's explosive offensive scheme overwhelms opposing secondaries while playing under prime-time home advantage.",
+      "kickoffTimeDisplay": "12/28 - 8:15 PM EST"
+    }
+  ],
+  "otherPredictions": [
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Tottenham Hotspur",
+      "awayTeam": "Brighton & Hove Albion",
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 84,
+      "analysisNote": "Both clubs display high defensive vulnerability coupled with progressive ball-progression metrics.",
+      "kickoffTimeDisplay": "15:00 GMT"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Hull City",
+      "awayTeam": "Leeds United",
+      "predictionType": "Away Win",
+      "confidencePct": 79,
+      "analysisNote": "Leeds possesses greater transitional pace which should punish Hull City's defensive turnovers.",
+      "kickoffTimeDisplay": "12:30 GMT"
     },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Osasuna",
       "predictionType": "Home Win",
-      "confidencePct": 86,
-      "analysisNote": "Real Sociedad excels in chance creation at home, making them strong favorites to break down Osasuna's backline.",
-      "kickoffTimeDisplay": "18:30 CET"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Lazio",
-      "predictionType": "Both Teams to Score",
-      "confidencePct": 85,
-      "analysisNote": "Both sides possess potent attacking threats and vulnerability in defensive transitions, suggesting goals at both ends.",
-      "kickoffTimeDisplay": "15:00 CET"
+      "confidencePct": 82,
+      "analysisNote": "Real Sociedad dominates possession metrics at home, neutralizing Osasuna's counter-attacking threats.",
+      "kickoffTimeDisplay": "17:30 GMT"
     },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Levante",
       "awayTeam": "Valencia",
-      "predictionType": "Draw",
-      "confidencePct": 83,
-      "analysisNote": "A fiercely contested regional derby where historical head-to-head metrics point toward a tightly fought stalemate.",
-      "kickoffTimeDisplay": "16:15 CET"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Torino",
-      "awayTeam": "Venezia",
-      "predictionType": "Home Win",
-      "confidencePct": 81,
-      "analysisNote": "Torino's aggressive pressing game should disrupt Venezia's build-up play and secure all three points.",
-      "kickoffTimeDisplay": "15:00 CET"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Cagliari",
-      "awayTeam": "Genoa",
       "predictionType": "Under 2.5 Goals",
-      "confidencePct": 80,
-      "analysisNote": "Both teams prioritize defensive stability, leading to a cagey matchup with limited clear-cut opportunities.",
-      "kickoffTimeDisplay": "12:30 CET"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Rayo Vallecano",
-      "awayTeam": "Atlético Madrid",
-      "predictionType": "Double Chance (X2)",
-      "confidencePct": 78,
-      "analysisNote": "Atlético Madrid rarely drops points against mid-table opposition, making the draw-no-bet or double chance a safe value play.",
-      "kickoffTimeDisplay": "14:00 CET"
+      "confidencePct": 75,
+      "analysisNote": "A tactical regional derby expected to feature conservative midfield structures and limited clear-cut chances.",
+      "kickoffTimeDisplay": "15:15 GMT"
     },
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Fiorentina",
       "awayTeam": "Lazio",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 75,
-      "analysisNote": "Tactical setups from both managers encourage wide play and high-volume shooting, increasing the likelihood of a high scoreline.",
-      "kickoffTimeDisplay": "15:00 CET"
+      "predictionType": "Draw",
+      "confidencePct": 73,
+      "analysisNote": "Evenly matched xG statistics and tactical cautiousness make a deadlock the most probable outcome.",
+      "kickoffTimeDisplay": "17:00 GMT"
     },
     {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Monza",
-      "awayTeam": "AC Milan",
-      "predictionType": "AC Milan Over 1.5 Team Goals",
-      "confidencePct": 72,
-      "analysisNote": "AC Milan's attacking trio has been in clinical form, easily clearing this threshold in recent away outings.",
-      "kickoffTimeDisplay": "20:45 CET"
+      "leagueLabel": "NBA",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Golden State Warriors",
+      "predictionType": "Over 231.5 Total Points",
+      "confidencePct": 80,
+      "analysisNote": "Pace factors and high three-point volume points to an offensively driven game script.",
+      "kickoffTimeDisplay": "12/28 - 9:00 PM EST"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Minnesota Timberwolves",
+      "predictionType": "Home Win",
+      "confidencePct": 85,
+      "analysisNote": "Denver's interior efficiency at Ball Arena creates matchup difficulties for Minnesota's rotation.",
+      "kickoffTimeDisplay": "12/28 - 10:30 PM EST"
     }
   ]
 }
