@@ -1,117 +1,117 @@
 {
   "dateIso": "2026-12-30",
-  "generatedAtMs": 1798612372867,
-  "highlightSummary": "Today's quantitative slate highlights high-probability home favorites in European football alongside key divisional NFL matchups, led by Barcelona, Borussia Dortmund, and FC Porto.",
+  "generatedAtMs": 1798650099818,
+  "highlightSummary": "Quantitative models for December 30, 2026, show high confidence in elite European fixtures and NBA matchups, leveraging recent defensive ratings and expected goals metrics.",
   "powerGames": [
     {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "FC Porto",
-      "awayTeam": "Slavia Prague",
+      "leagueLabel": "Premier League",
+      "homeTeam": "Fulham",
+      "awayTeam": "Arsenal",
+      "predictionType": "Away Win & Over 1.5 Goals",
+      "confidencePct": 94,
+      "analysisNote": "Arsenal's superior tactical discipline and high defensive efficiency make them strong favorites against a vulnerable Fulham backline.",
+      "kickoffTimeDisplay": "12/30 - 3:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Manchester United",
+      "awayTeam": "Sunderland",
       "predictionType": "Home Win",
-      "confidencePct": 91,
-      "analysisNote": "FC Porto's dominant home expected-goals differential and high pressing efficiency strongly favor them against Slavia Prague's vulnerable transition defense.",
-      "kickoffTimeDisplay": "Scheduled"
+      "confidencePct": 92,
+      "analysisNote": "Manchester United holds a significant talent advantage and boasts strong historical home form against newly promoted opposition.",
+      "kickoffTimeDisplay": "12/30 - 3:00 PM EST"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Internazionale",
+      "awayTeam": "Liverpool",
+      "predictionType": "Under 3.5 Goals",
+      "confidencePct": 90,
+      "analysisNote": "Tactical discipline and cautious European approaches from both managers point toward a tightly contested, low-scoring affair.",
+      "kickoffTimeDisplay": "12/30 - 4:00 PM EST"
     },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Espanyol",
       "awayTeam": "Barcelona",
       "predictionType": "Away Win",
+      "confidencePct": 95,
+      "analysisNote": "Barcelona's possession dominance and clinical finishing create an insurmountable mismatch against struggling Espanyol.",
+      "kickoffTimeDisplay": "12/30 - 4:00 PM EST"
+    },
+    {
+      "leagueLabel": "NBA",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Boston Celtics",
+      "predictionType": "Away Win - Moneyline",
       "confidencePct": 93,
-      "analysisNote": "Barcelona's superior possession metrics and clinical finishing in the final third give them a decisive edge in this Catalan derby.",
-      "kickoffTimeDisplay": "Scheduled"
+      "analysisNote": "Boston's elite perimeter defense and deep rotation give them a distinct edge on the road against an inconsistent Chicago side.",
+      "kickoffTimeDisplay": "12/30 - 8:00 PM EST"
+    }
+  ],
+  "otherPredictions": [
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "AFC Bournemouth",
+      "predictionType": "Both Teams to Score",
+      "confidencePct": 84,
+      "analysisNote": "Both clubs show consistent scoring traits while displaying vulnerabilities in defensive transition.",
+      "kickoffTimeDisplay": "12/30 - 3:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 82,
+      "analysisNote": "Villa Park fixtures typically feature high shot volumes and open tactical structures from both sides.",
+      "kickoffTimeDisplay": "12/30 - 3:00 PM EST"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Galatasaray",
+      "awayTeam": "Feyenoord Rotterdam",
+      "predictionType": "Home Win",
+      "confidencePct": 80,
+      "analysisNote": "Galatasaray's formidable home atmosphere provides a major boost in European group stage competition.",
+      "kickoffTimeDisplay": "12/30 - 2:00 PM EST"
     },
     {
       "leagueLabel": "Serie A",
-      "homeTeam": "AS Roma",
-      "awayTeam": "Frosinone",
-      "predictionType": "Home Win",
-      "confidencePct": 89,
-      "analysisNote": "AS Roma's defensive solidity at the Stadio Olimpico pairs favorably against a Frosinone side struggling to generate high-quality chances on the road.",
-      "kickoffTimeDisplay": "Scheduled"
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Lazio",
+      "predictionType": "Draw",
+      "confidencePct": 76,
+      "analysisNote": "Evenly matched mid-table rivals with similar defensive setups suggest a tactical stalemate.",
+      "kickoffTimeDisplay": "12/30 - 3:45 PM EST"
     },
     {
       "leagueLabel": "Bundesliga",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Mainz",
       "predictionType": "Home Win & Over 2.5 Goals",
-      "confidencePct": 88,
-      "analysisNote": "Dortmund's high-tempo attacking output at Signal Iduna Park consistently overwhelms mid-table defenses, projecting a comfortable multi-goal victory.",
-      "kickoffTimeDisplay": "Scheduled"
+      "confidencePct": 85,
+      "analysisNote": "Dortmund's explosive home attack should comfortably break down a defensively porous Mainz side.",
+      "kickoffTimeDisplay": "12/30 - 3:30 PM EST"
     },
     {
-      "leagueLabel": "NFL",
-      "homeTeam": "Los Angeles Chargers",
-      "awayTeam": "Kansas City Chiefs",
-      "predictionType": "Away Win",
-      "confidencePct": 86,
-      "analysisNote": "Kansas City's late-game execution and superior red-zone efficiency provide a reliable quantitative edge in this AFC West showdown.",
-      "kickoffTimeDisplay": "1/2 - 8:00 PM EST"
-    }
-  ],
-  "otherPredictions": [
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Internazionale",
-      "awayTeam": "Liverpool",
-      "predictionType": "Both Teams to Score (Yes)",
-      "confidencePct": 82,
-      "analysisNote": "Both clubs rank among the top in progressive passes and box entries, making an open, high-event match highly probable.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Aston Villa",
-      "awayTeam": "Borussia Dortmund",
-      "predictionType": "Over 2.5 Goals",
-      "confidencePct": 80,
-      "analysisNote": "Aston Villa's aggressive high line meets Dortmund's rapid counter-attacking pace, creating ideal conditions for multiple goals.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "LaLiga",
-      "homeTeam": "Real Sociedad",
-      "awayTeam": "Osasuna",
-      "predictionType": "Home Win",
+      "leagueLabel": "NBA",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "New Orleans Pelicans",
+      "predictionType": "Under Total Points",
       "confidencePct": 78,
-      "analysisNote": "Real Sociedad's structured midfield control and strong home clean-sheet rate give them a solid edge over Osasuna.",
-      "kickoffTimeDisplay": "Scheduled"
+      "analysisNote": "Pace metrics suggest a slower offensive tempo, limiting total possessions in this matchup.",
+      "kickoffTimeDisplay": "12/30 - 7:00 PM EST"
     },
     {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Monza",
-      "awayTeam": "AC Milan",
-      "predictionType": "Away Win",
+      "leagueLabel": "NBA",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Houston Rockets",
+      "predictionType": "Home Win - Spread",
       "confidencePct": 83,
-      "analysisNote": "AC Milan's superior squad depth and wing-play creation should break down Monza's low block over 90 minutes.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "Serie A",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Lazio",
-      "predictionType": "Draw or Away Win",
-      "confidencePct": 75,
-      "analysisNote": "Lazio's tactical discipline in away fixtures makes them a strong value play to avoid defeat against an inconsistent Fiorentina side.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Cincinnati Bengals",
-      "awayTeam": "Baltimore Ravens",
-      "predictionType": "Over 47.5 Total Points",
-      "confidencePct": 79,
-      "analysisNote": "Both AFC North offenses feature explosive passing and rushing metrics that project a high-scoring prime-time battle.",
-      "kickoffTimeDisplay": "12/31 - 8:15 PM EST"
-    },
-    {
-      "leagueLabel": "NFL",
-      "homeTeam": "Jacksonville Jaguars",
-      "awayTeam": "Washington Commanders",
-      "predictionType": "Away Win (+3.5)",
-      "confidencePct": 74,
-      "analysisNote": "Washington's balanced offensive attack and third-down conversion rate position them well to cover the spread on the road.",
-      "kickoffTimeDisplay": "1/2 - 4:30 PM EST"
+      "analysisNote": "Golden State's three-point volume and home-court shooting efficiency favor a comfortable margin of victory.",
+      "kickoffTimeDisplay": "12/30 - 10:00 PM EST"
     }
   ]
 }
