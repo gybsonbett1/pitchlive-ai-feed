@@ -1,124 +1,220 @@
 {
-  "generatedAtMs": 1798587644245,
+  "generatedAtMs": 1798612372867,
   "matches": {
-    "401874986": [
+    "401873156": [
       {
         "tvgId": "Arena4.hu@SD",
         "channelTitle": "Arena4",
-        "reason": "Hungarian sports channel carrying Serie A"
+        "reason": "Broadcasts NFL games in Hungary"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries NFL games in France"
+      }
+    ],
+    "401873160": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Broadcasts NFL games in Hungary"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries NFL games in France"
+      }
+    ],
+    "401874986": [
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Broadcasts Serie A matches"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries Serie A in France"
       }
     ],
     "401875014": [
       {
         "tvgId": "ArenaSport1Premium.si@SD",
         "channelTitle": "Arena Sport 1 Premium",
-        "reason": "Premium sports channel carrying Serie A"
+        "reason": "Broadcasts Serie A matches"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries Serie A in France"
       }
     ],
     "401875042": [
       {
         "tvgId": "ArenaSport2.sk@SD",
         "channelTitle": "Arena Sport 2",
-        "reason": "European sports channel carrying Serie A"
+        "reason": "Broadcasts Serie A matches"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Carries Serie A coverage"
       }
     ],
     "401875057": [
       {
         "tvgId": "ArenaSport1.sk@SD",
         "channelTitle": "Arena Sport 1",
-        "reason": "European sports channel carrying Serie A"
+        "reason": "Broadcasts Serie A matches"
+      },
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Carries Italian Serie A coverage"
       }
     ],
     "401875076": [
       {
         "tvgId": "ArenaSportPremiumM1.mk@SD",
         "channelTitle": "Arena Sport Premium M1",
-        "reason": "Regional sports channel carrying Serie A"
+        "reason": "Broadcasts Serie A matches"
+      },
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Carries Italian Serie A coverage"
       }
     ],
     "401882748": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "English-language international LaLiga broadcaster"
+        "tvgId": "ArenaSportPremiumM3.mk@SD",
+        "channelTitle": "Arena Sport Premium M3",
+        "reason": "Carries LaLiga coverage in Balkans"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Broadcasts LaLiga matches in France"
       }
     ],
     "401882750": [
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for LaLiga matches"
+        "reason": "Broadcasts LaLiga matches in France"
       },
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European sports channel carrying LaLiga"
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Carries LaLiga coverage in Balkans"
       }
     ],
     "401882753": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for LaLiga matches"
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "Broadcasts LaLiga matches in English"
       },
       {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "European sports channel carrying LaLiga"
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Carries LaLiga coverage in Balkans"
       }
     ],
     "401882754": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for LaLiga matches"
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "Broadcasts top LaLiga fixtures"
       },
       {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "International sports channel carrying LaLiga"
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Carries marquee LaLiga matches"
       }
     ],
-    "401910211": [
+    "401884691": [
       {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "International sports channel carrying NBA"
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "Broadcasts German Bundesliga in Hungary"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries German Bundesliga in France"
       }
     ],
-    "401910212": [
+    "401915278": [
       {
         "tvgId": "5Live.il@SD",
         "channelTitle": "5Live (1080p)",
-        "reason": "International sports channel carrying NBA"
-      }
-    ],
-    "401910213": [
-      {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for NBA games"
-      }
-    ],
-    "401910214": [
-      {
-        "tvgId": "5Sport4K.il@SD",
-        "channelTitle": "5Sport 4K (1080p)",
-        "reason": "High-definition international NBA broadcaster"
-      }
-    ],
-    "401910215": [
-      {
-        "tvgId": "ArenaSportPremiumM2.mk@SD",
-        "channelTitle": "Arena Sport Premium M2",
-        "reason": "Regional sports channel carrying NBA"
-      }
-    ],
-    "401910216": [
+        "reason": "Broadcasts UEFA Champions League matches"
+      },
       {
         "tvgId": "ArenaSportPremiumM3.mk@SD",
         "channelTitle": "Arena Sport Premium M3",
-        "reason": "Regional sports channel carrying NBA"
+        "reason": "Carries UEFA Champions League coverage"
+      }
+    ],
+    "401915279": [
+      {
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "Broadcasts UEFA Champions League in 4K"
+      },
+      {
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "Carries UEFA Champions League in France"
+      }
+    ],
+    "401915360": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "Broadcasts major Champions League fixtures"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Carries marquee Champions League matches"
+      }
+    ],
+    "401915362": [
+      {
+        "tvgId": "5Plus.il@SD",
+        "channelTitle": "5Plus (1080p)",
+        "reason": "Broadcasts UEFA Champions League matches"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Carries UEFA Champions League coverage"
+      }
+    ],
+    "401915363": [
+      {
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Broadcasts UEFA Champions League in Israel"
+      },
+      {
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Carries UEFA Champions League coverage"
+      }
+    ],
+    "401915364": [
+      {
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "Broadcasts UEFA Champions League matches"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Carries UEFA Champions League coverage"
       }
     ]
   }
