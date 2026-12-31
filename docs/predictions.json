@@ -1,116 +1,116 @@
 {
   "dateIso": "2026-12-31",
-  "generatedAtMs": 1798737244574,
-  "highlightSummary": "A packed New Year's Eve slate features high-stakes UEFA Champions League clashes, key NBA matchups, and an AFC North primetime showdown. Our quantitative models identify strong value in home favorites and high-efficiency offensive spots across European football and North American pro leagues.",
+  "generatedAtMs": 1798760299074,
+  "highlightSummary": "New Year's Eve features a loaded slate across European football and primetime NFL action, headlined by Barcelona's derby clash at Espanyol, Liverpool visiting Internazionale in the Champions League, and a high-stakes AFC North battle between the Bengals and Ravens.",
   "powerGames": [
-    {
-      "leagueLabel": "UEFA Champions League",
-      "homeTeam": "FC Porto",
-      "awayTeam": "Slavia Prague",
-      "predictionType": "FC Porto -1.5",
-      "confidencePct": 93,
-      "analysisNote": "Porto's home expected goals differential ranks among the top tier in Europe, while Slavia Prague struggles to contain high-pressing attacks away from home.",
-      "kickoffTimeDisplay": "Scheduled"
-    },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Espanyol",
       "awayTeam": "Barcelona",
-      "predictionType": "Barcelona ML",
+      "predictionType": "Barcelona Win",
+      "confidencePct": 94,
+      "analysisNote": "Barcelona's attacking depth and superior possession metrics give them a decisive edge in this Catalan derby. Espanyol has struggled to contain top-four offenses at home this season.",
+      "kickoffTimeDisplay": "Scheduled"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Internazionale",
+      "awayTeam": "Liverpool",
+      "predictionType": "Both Teams to Score (Yes)",
       "confidencePct": 91,
-      "analysisNote": "Barcelona holds a massive talent and possession edge in the Catalan derby, consistently creating high-value scoring chances against low-block defenses.",
+      "analysisNote": "Both clubs boast elite transitional attacks and have consistently found the back of the net in high-leverage European fixtures. Expect an open tactical battle with chances at both ends.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "Bundesliga",
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "Mainz",
-      "predictionType": "Borussia Dortmund ML",
-      "confidencePct": 89,
-      "analysisNote": "Dortmund's home form at Signal Iduna Park remains elite, and Mainz's defensive transition metrics leave them vulnerable to Dortmund's pace.",
+      "predictionType": "Borussia Dortmund Win",
+      "confidencePct": 90,
+      "analysisNote": "Dortmund's home form remains formidable, driven by high pressing and clinical finishing in the final third. Mainz's defensive vulnerabilities on the road make them clear underdogs.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
-      "leagueLabel": "NBA",
-      "homeTeam": "Cleveland Cavaliers",
-      "awayTeam": "LA Clippers",
-      "predictionType": "Cleveland Cavaliers -4.5",
-      "confidencePct": 88,
-      "analysisNote": "Cleveland's net rating at home and interior defensive efficiency give them a clear structural advantage over a Clippers squad on the road.",
-      "kickoffTimeDisplay": "12/31 - 3:00 PM EST"
+      "leagueLabel": "Serie A",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Frosinone",
+      "predictionType": "AS Roma Win",
+      "confidencePct": 89,
+      "analysisNote": "AS Roma holds a significant talent and tactical advantage at the Stadio Olimpico. Frosinone's leaky backline will struggle to absorb sustained pressure.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Cincinnati Bengals",
       "awayTeam": "Baltimore Ravens",
-      "predictionType": "Over 47.5 Total Points",
-      "confidencePct": 87,
-      "analysisNote": "Both AFC North offenses rank in the top ten in EPA per play, setting up a high-tempo primetime shootout in Cincinnati.",
+      "predictionType": "Over 48.5 Total Points",
+      "confidencePct": 88,
+      "analysisNote": "Division familiarity and two explosive quarterback-led offenses point toward a high-scoring primetime affair. Both units have consistently pushed totals over the number in recent matchups.",
       "kickoffTimeDisplay": "12/31 - 8:15 PM EST"
     }
   ],
   "otherPredictions": [
     {
       "leagueLabel": "UEFA Champions League",
-      "homeTeam": "Internazionale",
-      "awayTeam": "Liverpool",
-      "predictionType": "Both Teams to Score - Yes",
+      "homeTeam": "FC Porto",
+      "awayTeam": "Slavia Prague",
+      "predictionType": "FC Porto Win",
       "confidencePct": 84,
-      "analysisNote": "Both sides possess elite attacking trios and average over 2.0 expected goals per match in continental competition.",
+      "analysisNote": "Porto's experience in European competition and strong home-field advantage should see them control tempo. Slavia Prague may struggle to break down Porto's structured midfield.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
-      "leagueLabel": "Premier League",
-      "homeTeam": "Leeds United",
-      "awayTeam": "Everton",
-      "predictionType": "Leeds United Draw No Bet",
-      "confidencePct": 81,
-      "analysisNote": "Leeds' aggressive pressing at Elland Road should disrupt Everton's buildup, offering solid value with draw protection.",
+      "leagueLabel": "NFL",
+      "homeTeam": "Dallas Cowboys",
+      "awayTeam": "New York Giants",
+      "predictionType": "Dallas Cowboys Win",
+      "confidencePct": 83,
+      "analysisNote": "Dallas has dominated this NFC East rivalry in recent seasons with superior pass-rush pressure. The Giants' offense faces a tough road test against a disciplined secondary.",
+      "kickoffTimeDisplay": "1/3 - 1:00 PM EST"
+    },
+    {
+      "leagueLabel": "UEFA Champions League",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Borussia Dortmund",
+      "predictionType": "Over 2.5 Goals",
+      "confidencePct": 82,
+      "analysisNote": "Both sides favor verticality and aggressive attacking setups that leave space in transition. A fast-paced fixture with multiple goals is strongly projected.",
       "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "Serie A",
       "homeTeam": "Monza",
       "awayTeam": "AC Milan",
-      "predictionType": "AC Milan ML",
-      "confidencePct": 83,
-      "analysisNote": "AC Milan's superior midfield control and squad depth should comfortably carry them past a struggling Monza side.",
+      "predictionType": "AC Milan Win",
+      "confidencePct": 81,
+      "analysisNote": "AC Milan's superior squad quality and pace on the flanks should overwhelm Monza's defensive block. Expect the visitors to secure all three points.",
       "kickoffTimeDisplay": "Scheduled"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Minnesota Timberwolves",
-      "awayTeam": "Denver Nuggets",
-      "predictionType": "Under 224.5 Total Points",
-      "confidencePct": 79,
-      "analysisNote": "Familiarity between these Western Conference rivals typically results in physical half-court possessions and slower pace.",
-      "kickoffTimeDisplay": "12/31 - 4:00 PM EST"
-    },
-    {
-      "leagueLabel": "NBA",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Milwaukee Bucks",
-      "predictionType": "Milwaukee Bucks ML",
-      "confidencePct": 78,
-      "analysisNote": "Milwaukee's rim protection and transition scoring exploit Atlanta's perimeter defensive lapses.",
-      "kickoffTimeDisplay": "12/31 - 3:00 PM EST"
     },
     {
       "leagueLabel": "NFL",
       "homeTeam": "Los Angeles Chargers",
       "awayTeam": "Kansas City Chiefs",
-      "predictionType": "Kansas City Chiefs -2.5",
-      "confidencePct": 82,
-      "analysisNote": "Kansas City's late-season efficiency and third-down conversion rate give them the edge in a pivotal AFC West clash.",
+      "predictionType": "Kansas City Chiefs -3.5",
+      "confidencePct": 79,
+      "analysisNote": "Kansas City's late-season execution and coaching edge give them the upper hand in this AFC West showdown. Their defense has been effective at limiting explosive plays.",
       "kickoffTimeDisplay": "1/2 - 8:00 PM EST"
+    },
+    {
+      "leagueLabel": "Premier League",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Everton",
+      "predictionType": "Under 2.5 Goals",
+      "confidencePct": 78,
+      "analysisNote": "Both teams prioritize compact defensive structures and physical midfield battles. With limited clinical finishing on either side, a tight, low-scoring contest is likely.",
+      "kickoffTimeDisplay": "Scheduled"
     },
     {
       "leagueLabel": "LaLiga",
       "homeTeam": "Real Sociedad",
       "awayTeam": "Osasuna",
-      "predictionType": "Under 2.5 Total Goals",
+      "predictionType": "Real Sociedad Win",
       "confidencePct": 76,
-      "analysisNote": "Both Basque-region clubs prioritize compact defensive shapes, making a low-scoring tactical battle the most probable outcome.",
+      "analysisNote": "Real Sociedad's technical midfield control at home gives them a steady edge over a gritty Osasuna side. Patience in possession should eventually unlock the visitors' defense.",
       "kickoffTimeDisplay": "Scheduled"
     }
   ]
