@@ -1,215 +1,215 @@
 {
-  "generatedAtMs": 1798673957482,
+  "generatedAtMs": 1798698324210,
   "items": [
     {
       "tvgId": "5Gold.il@SD",
       "title": "5Gold (1080p)",
-      "brief": "Classic Israeli sports replays, archival football matches, and historic basketball moments.",
-      "expanded": "5Gold delivers a curated lineup of legendary Israeli and international sporting events from the archives. Viewers can revisit iconic football derbies, championship basketball games, and memorable Olympic performances throughout the late-night hours."
+      "brief": "Classic Israeli sports moments, archival football matches, and historic basketball broadcasts.",
+      "expanded": "5Gold delivers a curated selection of iconic Israeli and international sporting events from the archives. Viewers can relive memorable football derbies, championship basketball games, and classic Olympic highlights throughout the day."
     },
     {
       "tvgId": "5Live.il@SD",
       "title": "5Live (1080p)",
-      "brief": "Live Israeli sports coverage featuring football, basketball, and international tournament action.",
-      "expanded": "5Live brings real-time sports broadcasting to Israeli audiences with a focus on top-tier domestic and European competitions. Overnight programming includes live international feeds, post-game studio analysis, and full-match encores."
+      "brief": "Live Israeli sports coverage featuring premier football, basketball, and studio analysis.",
+      "expanded": "5Live brings real-time coverage of top domestic and European sporting competitions to Israeli viewers. The channel features live match broadcasts, pre-game tactical breakdowns, and post-game studio discussions."
     },
     {
       "tvgId": "5Max.il@SD",
       "title": "5Max (1080p)",
-      "brief": "High-definition coverage of premier European football, EuroLeague basketball, and combat sports.",
-      "expanded": "5Max showcases marquee international sporting events, including major football leagues and continental basketball action. Late-night schedules feature full replays of recent matchdays alongside magazine shows and athlete profiles."
+      "brief": "High-octane sports programming with live international leagues, combat sports, and highlights.",
+      "expanded": "5Max focuses on dynamic sports action, offering a mix of live international football, basketball, and combat sports. The schedule also includes in-depth magazine shows and extended match highlights."
     },
     {
       "tvgId": "5Plus.il@SD",
       "title": "5Plus (1080p)",
-      "brief": "Comprehensive Israeli sports programming with live events, studio debates, and highlights.",
-      "expanded": "5Plus offers a broad mix of domestic league coverage, international football, and daily sports news updates. Viewers tuning in tonight can catch extended match highlights, tactical breakdowns, and encore presentations."
+      "brief": "Comprehensive coverage of Israeli Premier League football, EuroLeague basketball, and sports news.",
+      "expanded": "5Plus serves as a key destination for live domestic and continental sports in Israel. It broadcasts major football fixtures, basketball tournaments, and daily sports news updates."
     },
     {
       "tvgId": "5Sport4K.il@SD",
       "title": "5Sport 4K (1080p)",
-      "brief": "Ultra-crisp sports broadcasting featuring flagship football matches and premier global competitions.",
-      "expanded": "5Sport 4K delivers top-tier sporting events with enhanced visual clarity for major domestic and international fixtures. Overnight programming highlights recent marquee clashes and high-definition sports documentaries."
+      "brief": "Ultra-sharp sports broadcasts featuring premier football, basketball, and major global tournaments.",
+      "expanded": "5Sport 4K showcases marquee sporting events with enhanced visual clarity and immersive audio. Fans can tune in for flagship football matches, European basketball, and major international championships."
     },
     {
       "tvgId": "5Sport.il@SD",
       "title": "5Sport",
-      "brief": "Israel's flagship sports channel offering live games, breaking news, and expert analysis.",
-      "expanded": "5Sport serves as the primary hub for Israeli sports fans, covering everything from Premier League football to local basketball. Late-night broadcasts feature round-the-clock news tickers, studio recaps, and encore match coverage."
+      "brief": "Israel's flagship sports channel featuring live matches, breaking news, and expert commentary.",
+      "expanded": "5Sport provides round-the-clock coverage of the biggest stories in Israeli and world sports. Programming includes live football and basketball games, daily news bulletins, and lively debate shows."
     },
     {
       "tvgId": "5Stars.il@SD",
       "title": "5Stars (1080p)",
-      "brief": "Dedicated sports channel featuring international football, tennis tournaments, and motorsport.",
-      "expanded": "5Stars complements the Sport 5 network with additional live feeds and specialized coverage of global athletics. Tonight's lineup includes encore broadcasts of recent international fixtures and magazine-style sports programming."
+      "brief": "Dedicated coverage of emerging athletes, youth leagues, and diverse international sports.",
+      "expanded": "5Stars highlights rising talent and a wide variety of athletic disciplines beyond mainstream football. The channel airs youth tournaments, Olympic sports, and special athlete profile documentaries."
     },
     {
       "tvgId": "30AGolfKingdom.us@SD",
       "title": "30A Golf Kingdom (720p)",
-      "brief": "Golf lifestyle programming, course tours, swing instruction, and tournament highlights.",
-      "expanded": "30A Golf Kingdom celebrates the sport of golf with scenic course features, equipment reviews, and tips from teaching professionals. Evening viewers can enjoy relaxing golf travelogues and instructional series."
+      "brief": "Coastal golf lifestyle, course tours, instruction, and tournament highlights from Florida.",
+      "expanded": "30A Golf Kingdom immerses viewers in the world of golf along Florida's scenic Emerald Coast. The network features pro-level swing instruction, resort course reviews, and regional tournament coverage."
     },
     {
       "tvgId": "ASpor.tr@SD",
       "title": "A Spor SD (1080p)",
-      "brief": "Turkish sports news, Süper Lig analysis, transfer rumors, and live studio debates.",
-      "expanded": "A Spor provides 24-hour coverage of Turkish football, focusing heavily on the Süper Lig and Turkish Cup. Late-night programming features lively panel discussions, matchday recaps, and breaking transfer updates."
+      "brief": "Turkish sports news, Süper Lig analysis, transfer rumors, and live cup matches.",
+      "expanded": "A Spor delivers continuous coverage of Turkish football, with a heavy focus on the Süper Lig and Turkish Cup. Viewers get breaking transfer news, live press conferences, and expert panel debates."
     },
     {
       "tvgId": "ASports.pk@SD",
       "title": "A Sports (720p)",
-      "brief": "Pakistani sports network featuring international cricket, PSL highlights, and football.",
-      "expanded": "A Sports is Pakistan's premier destination for live cricket, international tours, and major global sporting events. Overnight schedules include full-match replays, cricket analysis shows, and highlights from recent series."
+      "brief": "Pakistan's premier sports network featuring live cricket, football, and expert analysis.",
+      "expanded": "A Sports brings world-class cricket and international sporting events to audiences across Pakistan. Alongside live match broadcasts, the channel airs popular talk shows featuring former cricket legends."
     },
     {
       "tvgId": "ACCDigitalNetwork.us@SD",
       "title": "ACC Digital Network (1080p)",
-      "brief": "Atlantic Coast Conference college sports highlights, features, and classic game recaps.",
-      "expanded": "ACC Digital Network delivers fast-paced coverage of Atlantic Coast Conference athletics, spanning football, basketball, and Olympic sports. Tonight's programming features year-end bowl game recaps, top plays, and student-athlete spotlights."
+      "brief": "Atlantic Coast Conference college sports highlights, features, and live digital events.",
+      "expanded": "ACC Digital Network offers comprehensive coverage of Atlantic Coast Conference athletics across football, basketball, and Olympic sports. Programming includes game recaps, player spotlights, and exclusive behind-the-scenes features."
     },
     {
       "tvgId": "ACCNetwork.us@SD",
       "title": "ACC Network (1080p)",
-      "brief": "Live and studio coverage of Atlantic Coast Conference college football and basketball.",
-      "expanded": "ACC Network brings fans closer to their favorite college teams with live game broadcasts, press conferences, and expert commentary. Late-evening programming includes bowl season analysis, basketball encores, and original documentaries."
+      "brief": "Live Atlantic Coast Conference college football, basketball, and championship studio coverage.",
+      "expanded": "ACC Network is the official television home for Atlantic Coast Conference collegiate athletics. It broadcasts hundreds of live games annually, complemented by studio analysis and original documentaries."
     },
     {
       "tvgId": "ACISportTV.it@SD",
       "title": "ACI Sport TV SD (1080p)",
-      "brief": "Italian motorsport channel covering rally, karting, GT racing, and circuit championships.",
-      "expanded": "ACI Sport TV is the official broadcaster for the Automobile Club d'Italia, showcasing national and regional racing series. Overnight broadcasts feature season-in-review specials, rally highlights, and paddock interviews."
+      "brief": "Italian motorsport action featuring rally championships, karting, and GT racing.",
+      "expanded": "ACI Sport TV is dedicated to the thrilling world of Italian automobile racing and motorsport. The channel airs live rally stages, circuit championships, karting events, and technical motorsport magazines."
     },
     {
       "tvgId": "ACLCornholeTV.us@SD",
       "title": "ACL Cornhole TV (1080p)",
-      "brief": "Competitive cornhole tournaments, pro player matchups, and American Cornhole League events.",
-      "expanded": "ACL Cornhole TV brings non-stop bag-tossing action from the American Cornhole League's national and open tournaments. Viewers can watch top-ranked pros compete in singles, doubles, and crew cup formats."
+      "brief": "Competitive American Cornhole League tournaments, pro matchups, and championship events.",
+      "expanded": "ACL Cornhole TV brings the fast-growing sport of professional cornhole to screens nationwide. Viewers can watch intense singles and doubles tournaments, player profiles, and national championship finals."
     },
     {
       "tvgId": "Africa24Sport.fr@SD",
       "title": "Africa 24 Sport (1080p)",
-      "brief": "Pan-African sports news, continental football coverage, and athlete interviews.",
-      "expanded": "Africa 24 Sport highlights the achievements of African athletes across football, athletics, basketball, and combat sports. Late-night programming features continental sports news bulletins and profiles of rising stars."
+      "brief": "Pan-African sports news, football coverage, and profiles of continental athletic stars.",
+      "expanded": "Africa 24 Sport covers the vibrant sporting landscape across the African continent. The channel features football league updates, athletics coverage, and in-depth interviews with African sports figures."
     },
     {
       "tvgId": "AlIraqiaSport.iq@SD",
       "title": "Al Iraqia Sport (720p)",
-      "brief": "Iraqi sports broadcasting featuring domestic football, national team updates, and studio shows.",
-      "expanded": "Al Iraqia Sport covers the Iraqi Stars League, national football team fixtures, and local sporting competitions. Overnight viewers can catch match replays, sports talk shows, and regional athletic news."
+      "brief": "Iraqi domestic football, national team updates, and regional Middle Eastern sports.",
+      "expanded": "Al Iraqia Sport is the primary broadcaster for Iraqi Stars League football and national team fixtures. It also provides daily sports news, tactical analysis, and coverage of local athletic competitions."
     },
     {
       "tvgId": "AlfaSport.cy@SD",
       "title": "Alfa Sport (1080p) [Not 24/7]",
-      "brief": "Cypriot sports channel offering live local matches and regional athletic events.",
-      "expanded": "Alfa Sport provides coverage of Cypriot domestic leagues, basketball, and special sporting events on a part-time schedule. When on air, the channel delivers live local action and post-game commentary."
+      "brief": "Cypriot live sports broadcasts featuring domestic football, basketball, and local events.",
+      "expanded": "Alfa Sport provides live coverage of key sporting events across Cyprus on a scheduled basis. Viewers can tune in for domestic football matches, basketball games, and regional athletic competitions."
     },
     {
       "tvgId": "AmericanNinjaWarrior.us@SD",
       "title": "American Ninja Warrior (1080p)",
-      "brief": "Elite obstacle course competitions featuring athletes tackling challenging physical stages.",
-      "expanded": "American Ninja Warrior showcases incredible feats of strength, agility, and endurance as competitors face iconic obstacles like the Warped Wall. Tonight's marathon features thrilling qualifying rounds and national finals runs."
+      "brief": "High-intensity obstacle course competitions featuring elite athletes tackling challenging physical stages.",
+      "expanded": "American Ninja Warrior showcases incredible feats of strength, agility, and endurance as competitors race through demanding obstacle courses. The channel airs classic seasons, regional qualifiers, and thrilling national finals."
     },
     {
       "tvgId": "AntenaPlayEvents.ro@SD",
       "title": "AntenaPlay Events (576p) [Not 24/7]",
-      "brief": "Romanian live event stream featuring special sports broadcasts and exclusive matches.",
-      "expanded": "AntenaPlay Events operates as a dedicated pop-up channel for live Romanian and international sporting fixtures. During active broadcast windows, viewers can tune in for uninterrupted match coverage."
+      "brief": "Romanian special event sports broadcasts, live football, and exclusive tournament feeds.",
+      "expanded": "AntenaPlay Events operates as an event-driven channel delivering live sports to Romanian audiences. It airs selected football matches, motorsport races, and special sporting competitions as scheduled."
     },
     {
       "tvgId": "AntenaSport.ro@SD",
       "title": "AntenaSport",
-      "brief": "Romanian sports news, Liga 1 highlights, and exclusive athlete interviews.",
-      "expanded": "AntenaSport delivers up-to-the-minute coverage of Romanian football, tennis, handball, and Formula 1. Late-night programming includes daily sports bulletins, matchday summaries, and trending sports stories."
+      "brief": "Romanian sports news, Liga I football highlights, and international athletic updates.",
+      "expanded": "AntenaSport keeps Romanian fans informed with continuous sports news, match recaps, and athlete interviews. The channel covers domestic football, European competitions, tennis, and major global sporting headlines."
     },
     {
       "tvgId": "Arena4.hu@SD",
       "title": "Arena4",
-      "brief": "Hungarian sports network featuring NFL football, motorsports, and European soccer.",
-      "expanded": "Arena4 brings premier international sports to Hungarian audiences, including American football, MotoGP, and top European football leagues. Overnight schedules feature full replays of recent NFL games and motorsport highlights."
+      "brief": "Hungarian sports channel featuring European football, NFL, MotoGP, and combat sports.",
+      "expanded": "Arena4 offers a diverse lineup of international sports for Hungarian viewers. Programming includes live American football, MotoGP racing, European football leagues, and professional wrestling."
     },
     {
       "tvgId": "ArenaSport1.sk@SD",
       "title": "Arena Sport 1",
-      "brief": "Slovak sports channel broadcasting international football, hockey, and tennis.",
-      "expanded": "Arena Sport 1 offers comprehensive coverage of major European football leagues, ice hockey, and tennis tournaments for Slovak viewers. Late-night programming includes encore match broadcasts and sports magazine shows."
+      "brief": "Slovak and Czech sports coverage with live football, hockey, and motorsport.",
+      "expanded": "Arena Sport 1 delivers top-tier international and regional sports to viewers in Slovakia and the Czech Republic. The schedule features live European football leagues, ice hockey, and motorsports."
     },
     {
       "tvgId": "ArenaSport1Premium.si@SD",
       "title": "Arena Sport 1 Premium",
-      "brief": "Slovenian premium sports channel featuring top-tier football, NBA, and Champions League.",
-      "expanded": "Arena Sport 1 Premium is the flagship destination in Slovenia for marquee live sports, including elite European football and NBA basketball. Tonight's schedule features replays of recent top clashes and studio analysis."
+      "brief": "Slovenian premium sports channel broadcasting top European football and basketball leagues.",
+      "expanded": "Arena Sport 1 Premium is the flagship destination for live sports in Slovenia. It airs marquee football matches, NBA and EuroLeague basketball, and comprehensive pre-game studio shows."
     },
     {
       "tvgId": "ArenaSport2.sk@SD",
       "title": "Arena Sport 2",
-      "brief": "Slovak sports coverage featuring secondary live feeds, basketball, and combat sports.",
-      "expanded": "Arena Sport 2 complements Arena Sport 1 by broadcasting simultaneous live events, regional leagues, and combat sports. Overnight viewers can watch encore presentations of recent football and basketball fixtures."
+      "brief": "Secondary Slovak sports feed featuring live football, tennis, and international tournaments.",
+      "expanded": "Arena Sport 2 complements its sister channel by providing additional live sporting events for Slovak and Czech audiences. Viewers can catch concurrent football fixtures, tennis tournaments, and motorsport races."
     },
     {
       "tvgId": "ArenaSportPremiumM1.mk@SD",
       "title": "Arena Sport Premium M1",
-      "brief": "North Macedonian premium sports channel with elite football and basketball coverage.",
-      "expanded": "Arena Sport Premium M1 delivers top-tier international sports to North Macedonia, focusing on Champions League football, Premier League action, and NBA games. Late-night programming consists of full-match replays and highlight packages."
+      "brief": "Macedonian premium sports network airing top European football and basketball.",
+      "expanded": "Arena Sport Premium M1 brings premier live sports action to viewers in North Macedonia. The channel features flagship European football competitions, regional basketball, and expert commentary."
     },
     {
       "tvgId": "ArenaSportPremiumM2.mk@SD",
       "title": "Arena Sport Premium M2",
-      "brief": "North Macedonian sports channel showcasing European football, tennis, and regional leagues.",
-      "expanded": "Arena Sport Premium M2 provides additional live sports coverage alongside M1, featuring major European football leagues and international tournaments. Overnight schedules include encore broadcasts of recent marquee matchups."
+      "brief": "Macedonian live sports channel featuring European football, handball, and studio analysis.",
+      "expanded": "Arena Sport Premium M2 offers a wide array of live sporting events for Macedonian fans. Programming includes international football leagues, regional handball tournaments, and matchday analysis."
     },
     {
       "tvgId": "ArenaSportPremiumM3.mk@SD",
       "title": "Arena Sport Premium M3",
-      "brief": "North Macedonian sports network featuring live global events, motorsports, and handball.",
-      "expanded": "Arena Sport Premium M3 rounds out the Arena Sport Premium lineup in North Macedonia with diverse coverage of handball, motorsports, and football. Late-night viewers can catch full-event replays and sports specials."
+      "brief": "Additional Macedonian sports feed broadcasting live football, tennis, and motorsport.",
+      "expanded": "Arena Sport Premium M3 expands live sports coverage in North Macedonia with simultaneous event broadcasts. Fans can tune in for European football, ATP tennis, and major motorsport events."
     },
     {
       "tvgId": "Arryadia.ma@SD",
       "title": "Arryadia (720p)",
-      "brief": "Moroccan sports channel covering Botola Pro football, athletics, and national teams.",
-      "expanded": "Arryadia is Morocco's dedicated public sports broadcaster, offering extensive coverage of domestic Botola Pro football and national team competitions. Overnight programming features match replays, studio debates, and Moroccan sports news."
+      "brief": "Moroccan national sports channel covering Botola Pro football and athletics.",
+      "expanded": "Arryadia is Morocco's dedicated public sports broadcaster, featuring extensive coverage of the Botola Pro football league. It also airs national team matches, athletics, and Moroccan Olympic sports."
     },
     {
       "tvgId": "AS3SportTV.ve@SD",
       "title": "AS3 Sport TV (1080p)",
       "brief": "Venezuelan sports programming featuring baseball, football, and local athletic events.",
-      "expanded": "AS3 Sport TV brings Venezuelan sports fans coverage of domestic baseball, Liga FUTVE football, and international sporting news. Evening broadcasts include live studio commentary, game highlights, and athlete interviews."
+      "expanded": "AS3 Sport TV delivers regional and international sports coverage to Venezuelan audiences. The channel highlights domestic baseball, Liga FUTVE football, and local sports news."
     },
     {
       "tvgId": "AstrahanRuSport.ru@SD",
       "title": "Astrahan.Ru Sport (720p)",
-      "brief": "Russian regional sports channel covering local football, handball, and community athletics.",
-      "expanded": "Astrahan.Ru Sport focuses on regional sporting events in Astrakhan, including local handball, football matches, and youth competitions. Overnight programming features recorded local tournaments and regional sports features."
+      "brief": "Russian regional sports coverage from Astrakhan featuring handball, football, and athletics.",
+      "expanded": "Astrahan.Ru Sport focuses on local sporting events and teams in the Astrakhan region of Russia. Viewers can watch regional handball, football matches, and youth athletic competitions."
     },
     {
       "tvgId": "ATGLive.se@SD",
       "title": "ATG Live (720p)",
-      "brief": "Swedish horse racing and trotting channel with live race coverage and odds.",
-      "expanded": "ATG Live is Sweden's premier destination for harness racing and thoroughbred action, offering live feeds from tracks across Scandinavia. Late-night broadcasts feature race replays, betting analysis, and upcoming card previews."
+      "brief": "Swedish live horse racing, trotting events, and expert betting analysis.",
+      "expanded": "ATG Live provides continuous coverage of Swedish and international harness racing and trotting. The channel features live race broadcasts, trackside interviews, and expert wagering insights."
     },
     {
       "tvgId": "AwapaSportsTV.sv@SD",
       "title": "Awapa Sports TV (1080p) [Not 24/7]",
-      "brief": "Salvadoran sports channel broadcasting local football, basketball, and regional tournaments.",
-      "expanded": "Awapa Sports TV delivers coverage of El Salvador's domestic sports scene, including local football leagues and community tournaments. When active, the channel provides live match feeds and post-game recaps."
+      "brief": "Salvadoran sports broadcasts featuring local football, basketball, and community tournaments.",
+      "expanded": "Awapa Sports TV airs scheduled live sporting events from El Salvador. Programming focuses on domestic football leagues, regional basketball, and local athletic competitions."
     },
     {
       "tvgId": "AztecaDeportesNetwork.mx@SD",
       "title": "Azteca Deportes Network (720p)",
-      "brief": "Mexican sports network featuring Liga MX football, boxing, and lively studio analysis.",
-      "expanded": "Azteca Deportes Network offers 24-hour coverage of Mexican and international sports, anchored by Liga MX football and championship boxing. Tonight's programming includes evening sports talk shows, match highlights, and boxing replays."
+      "brief": "Mexican sports network featuring Liga MX football, boxing, and lively debate.",
+      "expanded": "Azteca Deportes Network delivers comprehensive sports coverage tailored for Mexican audiences. The channel airs Liga MX highlights, championship boxing, and popular sports talk shows."
     },
     {
       "tvgId": "BahrainSports1.bh@SD",
       "title": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "brief": "Bahraini sports channel covering domestic football, horse racing, and Gulf tournaments.",
-      "expanded": "Bahrain Sports 1 serves as the primary broadcaster for Bahraini Premier League football, equestrian events, and national team fixtures. During broadcast hours, viewers can watch live local competitions and studio analysis."
+      "brief": "Bahraini national sports channel covering domestic football, handball, and regional events.",
+      "expanded": "Bahrain Sports 1 broadcasts major domestic and Gulf region sporting events on a scheduled basis. Viewers can watch Bahraini Premier League football, national team fixtures, and local championships."
     },
     {
       "tvgId": "BahrainSports2.bh@SD",
       "title": "Bahrain Sports 2 (720p) [Not 24/7]",
-      "brief": "Secondary Bahraini sports channel featuring live regional events, basketball, and volleyball.",
-      "expanded": "Bahrain Sports 2 complements Bahrain Sports 1 by airing simultaneous live matches from domestic basketball, volleyball, and handball leagues. When on air, the channel delivers uninterrupted coverage of local sporting events."
+      "brief": "Secondary Bahraini sports channel airing concurrent live matches and youth athletics.",
+      "expanded": "Bahrain Sports 2 supports the primary network by broadcasting additional live sporting events across Bahrain. Programming includes secondary football fixtures, volleyball, basketball, and regional tournaments."
     }
   ]
 }

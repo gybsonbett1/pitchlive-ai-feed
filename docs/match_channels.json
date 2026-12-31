@@ -1,220 +1,220 @@
 {
-  "generatedAtMs": 1798673957482,
+  "generatedAtMs": 1798698324210,
   "matches": {
+    "401873156": [
+      {
+        "tvgId": "Arena4.hu@SD",
+        "channelTitle": "Arena4",
+        "reason": "NFL rights holder in Hungary"
+      },
+      {
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional NFL broadcast channel"
+      }
+    ],
     "401874986": [
       {
         "tvgId": "ArenaSport1Premium.si@SD",
         "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports network airing Serie A"
+        "reason": "Regional Serie A broadcast channel"
       },
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Italian Serie A"
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "Serie A 4K broadcast"
       }
     ],
     "401875014": [
       {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports network airing Serie A"
+        "tvgId": "ArenaSport2.sk@SD",
+        "channelTitle": "Arena Sport 2",
+        "reason": "Regional Serie A broadcast channel"
       },
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Italian Serie A"
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Serie A coverage in Israel"
       }
     ],
     "401875042": [
       {
-        "tvgId": "ArenaSport2.sk@SD",
-        "channelTitle": "Arena Sport 2",
-        "reason": "European sports network airing Serie A"
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Regional Serie A broadcast channel"
       },
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "International broadcaster for Italian Serie A"
+        "tvgId": "5Plus.il@SD",
+        "channelTitle": "5Plus (1080p)",
+        "reason": "Serie A coverage in Israel"
       }
     ],
     "401875057": [
       {
         "tvgId": "ArenaSport1.sk@SD",
         "channelTitle": "Arena Sport 1",
-        "reason": "European sports network airing Serie A"
+        "reason": "Regional Serie A broadcast channel"
       },
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Italian Serie A"
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Serie A coverage in Israel"
       }
     ],
     "401875076": [
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European sports network airing Serie A"
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional Serie A broadcast channel"
       },
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Italian Serie A"
+        "tvgId": "5Stars.il@SD",
+        "channelTitle": "5Stars (1080p)",
+        "reason": "Serie A coverage in Israel"
+      }
+    ],
+    "401879182": [
+      {
+        "tvgId": "CanalPlusSport1.cz@SD",
+        "channelTitle": "Canal+ Sport 1",
+        "reason": "Premier League rights holder in region"
+      },
+      {
+        "tvgId": "ArenaSport1Premium.si@SD",
+        "channelTitle": "Arena Sport 1 Premium",
+        "reason": "Regional Premier League broadcast channel"
       }
     ],
     "401882748": [
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Spanish LaLiga"
+        "reason": "LaLiga rights holder in France"
       },
       {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports network airing LaLiga"
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional LaLiga broadcast channel"
       }
     ],
     "401882750": [
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for Spanish LaLiga"
+        "reason": "LaLiga rights holder in France"
       },
       {
         "tvgId": "ArenaSport1.sk@SD",
         "channelTitle": "Arena Sport 1",
-        "reason": "European sports network airing LaLiga"
+        "reason": "Regional LaLiga broadcast channel"
       }
     ],
     "401882753": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "International broadcaster for Spanish LaLiga"
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "LaLiga rights holder in France"
       },
       {
         "tvgId": "ArenaSport2.sk@SD",
         "channelTitle": "Arena Sport 2",
-        "reason": "European sports network airing LaLiga"
+        "reason": "Regional LaLiga broadcast channel"
       }
     ],
     "401882754": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "International broadcaster for Spanish LaLiga"
+        "tvgId": "beINSports2.qa@France",
+        "channelTitle": "beIN Sports 2 France",
+        "reason": "LaLiga rights holder in France"
       },
       {
         "tvgId": "ArenaSport1Premium.si@SD",
         "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports network airing LaLiga"
+        "reason": "Regional LaLiga broadcast channel"
       }
     ],
     "401884691": [
       {
         "tvgId": "Arena4.hu@SD",
         "channelTitle": "Arena4",
-        "reason": "Hungarian sports channel airing Bundesliga"
+        "reason": "Bundesliga rights holder in Hungary"
       },
       {
         "tvgId": "beINSports2.qa@France",
         "channelTitle": "beIN Sports 2 France",
-        "reason": "International broadcaster for German Bundesliga"
-      }
-    ],
-    "401910220": [
-      {
-        "tvgId": "5Sport.il@SD",
-        "channelTitle": "5Sport",
-        "reason": "International sports channel airing NBA games"
-      },
-      {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports network airing NBA"
-      }
-    ],
-    "401910221": [
-      {
-        "tvgId": "5Live.il@SD",
-        "channelTitle": "5Live (1080p)",
-        "reason": "International sports channel airing NBA games"
-      },
-      {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "International broadcaster for NBA games"
+        "reason": "Bundesliga broadcast in France"
       }
     ],
     "401915278": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "Regional broadcaster for UEFA Champions League"
-      },
-      {
         "tvgId": "ArenaSport2.sk@SD",
         "channelTitle": "Arena Sport 2",
-        "reason": "European sports channel airing Champions League"
+        "reason": "Regional UEFA Champions League broadcaster"
+      },
+      {
+        "tvgId": "5Stars.il@SD",
+        "channelTitle": "5Stars (1080p)",
+        "reason": "Champions League coverage in Israel"
       }
     ],
     "401915279": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "Regional broadcaster for UEFA Champions League"
+        "tvgId": "ArenaSport1.sk@SD",
+        "channelTitle": "Arena Sport 1",
+        "reason": "Regional UEFA Champions League broadcaster"
       },
       {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports channel airing Champions League"
+        "tvgId": "5Sport4K.il@SD",
+        "channelTitle": "5Sport 4K (1080p)",
+        "reason": "Champions League 4K broadcast"
       }
     ],
     "401915360": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "Regional broadcaster for UEFA Champions League"
+        "tvgId": "beINSportsEnglish2.qa@SD",
+        "channelTitle": "beIN Sports English 2",
+        "reason": "UEFA Champions League English broadcast"
       },
       {
         "tvgId": "ArenaSport1Premium.si@SD",
         "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports channel airing Champions League"
+        "reason": "Regional UEFA Champions League broadcaster"
       }
     ],
     "401915362": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "Regional broadcaster for UEFA Champions League"
+        "tvgId": "ArenaSportPremiumM3.mk@SD",
+        "channelTitle": "Arena Sport Premium M3",
+        "reason": "Regional UEFA Champions League broadcaster"
       },
       {
-        "tvgId": "ArenaSport1.sk@SD",
-        "channelTitle": "Arena Sport 1",
-        "reason": "European sports channel airing Champions League"
+        "tvgId": "5Live.il@SD",
+        "channelTitle": "5Live (1080p)",
+        "reason": "Champions League coverage in Israel"
       }
     ],
     "401915363": [
       {
-        "tvgId": "beINSports2.qa@France",
-        "channelTitle": "beIN Sports 2 France",
-        "reason": "Regional broadcaster for UEFA Champions League"
+        "tvgId": "ArenaSportPremiumM2.mk@SD",
+        "channelTitle": "Arena Sport Premium M2",
+        "reason": "Regional UEFA Champions League broadcaster"
       },
       {
-        "tvgId": "ArenaSportPremiumM1.mk@SD",
-        "channelTitle": "Arena Sport Premium M1",
-        "reason": "European sports channel airing Champions League"
+        "tvgId": "5Plus.il@SD",
+        "channelTitle": "5Plus (1080p)",
+        "reason": "Champions League coverage in Israel"
       }
     ],
     "401915364": [
       {
-        "tvgId": "beINSportsEnglish2.qa@SD",
-        "channelTitle": "beIN Sports English 2",
-        "reason": "Regional broadcaster for UEFA Champions League"
+        "tvgId": "ArenaSportPremiumM1.mk@SD",
+        "channelTitle": "Arena Sport Premium M1",
+        "reason": "Regional UEFA Champions League broadcaster"
       },
       {
-        "tvgId": "ArenaSport1Premium.si@SD",
-        "channelTitle": "Arena Sport 1 Premium",
-        "reason": "European sports channel airing Champions League"
+        "tvgId": "5Sport.il@SD",
+        "channelTitle": "5Sport",
+        "reason": "Champions League coverage in Israel"
       }
     ]
   }
